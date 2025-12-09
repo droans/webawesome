@@ -12,9 +12,9 @@ import styles from './avatar.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
- * @slot icon - The default icon to use when no image or initials are present. Works best with `<wa-icon>`.
+ * @slot icon - The default icon to use when no image or initials are present. Works best with `<wa-mpc-icon>`.
  *
  * @event wa-error - The image could not be loaded. This may because of an invalid URL, a temporary network condition, or some
  * unknown cause.
@@ -79,7 +79,7 @@ export default class WaAvatar extends WebAwesomeElement {
     } else {
       avatarWithoutImage = html`
         <slot name="icon" part="icon" class="icon" role="img" aria-label=${this.label}>
-          <wa-icon name="user" library="system" variant="solid"></wa-icon>
+          <wa-mpc-icon name="user" library="system" variant="solid"></wa-mpc-icon>
         </slot>
       `;
     }

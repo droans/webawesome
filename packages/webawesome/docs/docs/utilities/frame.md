@@ -40,7 +40,7 @@ Frames are well-suited for images and image placeholders.
       <span>J.R.R. Tolkien</span>
     </div>
     <wa-button id="options-menu" appearance="plain">
-      <wa-icon name="ellipsis" label="Options"></wa-icon>
+      <wa-mpc-icon name="ellipsis" label="Options"></wa-mpc-icon>
     </wa-button>
     <wa-tooltip for="options-menu">Options</wa-tooltip>
   </div>
@@ -59,7 +59,7 @@ Frames are well-suited for images and image placeholders.
       <div class="wa-flank:end wa-gap-xs">
         <wa-button size="small" appearance="filled" variant="brand">Adopt this pet</wa-button>
         <wa-button id="fav-whitesocks" appearance="plain" size="small">
-          <wa-icon name="heart" variant="regular" label="Favorite"></wa-icon>
+          <wa-mpc-icon name="heart" variant="regular" label="Favorite"></wa-mpc-icon>
         </wa-button>
         <wa-tooltip for="fav-whitesocks">Favorite</wa-tooltip>
       </div>
@@ -68,7 +68,7 @@ Frames are well-suited for images and image placeholders.
   <wa-card>
     <div class="wa-frame:landscape" slot="header">
       <div class="wa-stack wa-align-items-center wa-gap-xs wa-caption-s">
-        <wa-icon name="paw"></wa-icon>
+        <wa-mpc-icon name="paw"></wa-mpc-icon>
         <span>Photo coming soon</span>
       </div>
     </div>
@@ -78,7 +78,7 @@ Frames are well-suited for images and image placeholders.
       <div class="wa-flank:end wa-gap-xs">
         <wa-button size="small" appearance="filled" variant="brand">Adopt this pet</wa-button>
         <wa-button id="fav-bumpkin" appearance="plain" size="small">
-          <wa-icon name="heart" variant="regular" label="Favorite"></wa-icon>
+          <wa-mpc-icon name="heart" variant="regular" label="Favorite"></wa-mpc-icon>
         </wa-button>
         <wa-tooltip for="fav-bumpkin">Favorite</wa-tooltip>
       </div>
@@ -94,7 +94,7 @@ Frames are well-suited for images and image placeholders.
       <div class="wa-flank:end wa-gap-xs">
         <wa-button size="small" appearance="filled" variant="brand">Adopt this pet</wa-button>
         <wa-button id="fav-swishtail" appearance="plain" size="small">
-          <wa-icon name="heart" variant="regular" label="Favorite"></wa-icon>
+          <wa-mpc-icon name="heart" variant="regular" label="Favorite"></wa-mpc-icon>
         </wa-button>
         <wa-tooltip for="fav-swishtail">Favorite</wa-tooltip>
       </div>
@@ -110,7 +110,7 @@ Frames are well-suited for images and image placeholders.
       <div class="wa-flank:end wa-gap-xs">
         <wa-button size="small" appearance="filled" variant="brand">Adopt this pet</wa-button>
         <wa-button id="fav-sharpears" appearance="plain" size="small">
-          <wa-icon name="heart" variant="regular" label="Favorite"></wa-icon>
+          <wa-mpc-icon name="heart" variant="regular" label="Favorite"></wa-mpc-icon>
         </wa-button>
         <wa-tooltip for="fav-sharpears">Favorite</wa-tooltip>
       </div>

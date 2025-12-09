@@ -12,7 +12,7 @@ import styles from './callout.css';
  * @since 3.0
  *
  * @slot - The callout's main content.
- * @slot icon - An icon to show in the callout. Works best with `<wa-icon>`.
+ * @slot icon - An icon to show in the callout. Works best with `<wa-mpc-icon>`.
  *
  * @csspart icon - The container that wraps the optional icon.
  * @csspart message - The container that wraps the callout's main content.

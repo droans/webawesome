@@ -14,13 +14,13 @@ import styles from './animated-image.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @event wa-load - Emitted when the image loads successfully.
  * @event wa-error - Emitted when the image fails to load.
  *
- * @slot play-icon - Optional play icon to use instead of the default. Works best with `<wa-icon>`.
- * @slot pause-icon - Optional pause icon to use instead of the default. Works best with `<wa-icon>`.
+ * @slot play-icon - Optional play icon to use instead of the default. Works best with `<wa-mpc-icon>`.
+ * @slot pause-icon - Optional pause icon to use instead of the default. Works best with `<wa-mpc-icon>`.
  *
  * @csspart control-box - The container that surrounds the pause/play icons and provides their background.
  *
@@ -128,16 +128,16 @@ export default class WaAnimatedImage extends WebAwesomeElement {
 
               <div part="control-box" class="control-box" aria-hidden="true">
                 <slot name="play-icon">
-                  <wa-icon
+                  <wa-mpc-icon
                     name="play"
                     library="system"
                     variant="solid"
                     class="default"
                     style="margin-inline-start: 3px;"
-                  ></wa-icon>
+                  ></wa-mpc-icon>
                 </slot>
                 <slot name="pause-icon">
-                  <wa-icon name="pause" library="system" variant="solid" class="default"></wa-icon>
+                  <wa-mpc-icon name="pause" library="system" variant="solid" class="default"></wa-mpc-icon>
                 </slot>
               </div>
             `

@@ -30,13 +30,13 @@ Copy Buttons display feedback in a tooltip. You can customize the labels using t
 
 ### Custom Icons
 
-Use the `copy-icon`, `success-icon`, and `error-icon` slots to customize the icons that get displayed for each state. You can use [`<wa-icon>`](/docs/components/icon) or your own images.
+Use the `copy-icon`, `success-icon`, and `error-icon` slots to customize the icons that get displayed for each state. You can use [`<wa-mpc-icon>`](/docs/components/icon) or your own images.
 
 ```html {.example}
 <wa-copy-button value="Copied from a custom button">
-  <wa-icon slot="copy-icon" name="clipboard" variant="regular"></wa-icon>
-  <wa-icon slot="success-icon" name="thumbs-up" variant="solid"></wa-icon>
-  <wa-icon slot="error-icon" name="xmark" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="copy-icon" name="clipboard" variant="regular"></wa-mpc-icon>
+  <wa-mpc-icon slot="success-icon" name="thumbs-up" variant="solid"></wa-mpc-icon>
+  <wa-mpc-icon slot="error-icon" name="xmark" variant="solid"></wa-mpc-icon>
 </wa-copy-button>
 ```
 
@@ -101,9 +101,9 @@ You can customize the button to your liking with CSS.
 
 ```html {.example}
 <wa-copy-button value="I'm so stylish" class="custom-styles">
-  <wa-icon slot="copy-icon" name="clipboard"></wa-icon>
-  <wa-icon slot="success-icon" name="thumbs-up"></wa-icon>
-  <wa-icon slot="error-icon" name="thumbs-down"></wa-icon>
+  <wa-mpc-icon slot="copy-icon" name="clipboard"></wa-mpc-icon>
+  <wa-mpc-icon slot="success-icon" name="thumbs-up"></wa-mpc-icon>
+  <wa-mpc-icon slot="error-icon" name="thumbs-down"></wa-mpc-icon>
 </wa-copy-button>
 
 <style>

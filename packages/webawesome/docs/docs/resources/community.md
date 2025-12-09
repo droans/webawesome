@@ -18,7 +18,7 @@ The [discussion forum](https://github.com/shoelace-style/webawesome/discussions)
 - Learn more about the project, its values, and its roadmap
 
 <wa-button variant="brand" href="https://github.com/shoelace-style/webawesome/discussions" target="_blank" style="margin-block-end: var(--wa-content-spacing);">
-  <wa-icon name="github" family="brands" slot="start"></wa-icon>
+  <wa-mpc-icon name="github" family="brands" slot="start"></wa-mpc-icon>
   Join the Discussion
 </wa-button>
 
@@ -32,7 +32,7 @@ The [community chat](https://discord.gg/mg8f26C) is open to the public and power
 - Chat live with other designers, developers, and Web Awesome fans
 
 <wa-button variant="brand" href="https://discord.gg/mg8f26C" target="_blank" style="margin-block-end: var(--wa-content-spacing);">
-  <wa-icon name="discord" family="brands" slot="start"></wa-icon>
+  <wa-mpc-icon name="discord" family="brands" slot="start"></wa-mpc-icon>
   Join the Chat
 </wa-button>
 
@@ -44,19 +44,19 @@ Follow Web Awesome on [Bluesky](https://bsky.app/profile/webawesome.com), [X (Tw
 
 <div class="wa-cluster wa-gap-l">
   <wa-button variant="brand" href="https://bsky.app/profile/webawesome.com" rel="noopener noreferrer" target="_blank">
-    <wa-icon name="bluesky" family="brands" slot="start"></wa-icon>
+    <wa-mpc-icon name="bluesky" family="brands" slot="start"></wa-mpc-icon>
     Bluesky
   </wa-button>
   <wa-button variant="brand" href="https://twitter.com/webawesomer" rel="noopener noreferrer" target="_blank">
-    <wa-icon name="x-twitter" family="brands" slot="start"></wa-icon>
+    <wa-mpc-icon name="x-twitter" family="brands" slot="start"></wa-mpc-icon>
     X (Twitter)
   </wa-button>
   <wa-button variant="brand" href="https://mastodon.social/@webawesome" rel="noopener noreferrer" target="_blank">
-    <wa-icon name="mastodon" family="brands" slot="start"></wa-icon>
+    <wa-mpc-icon name="mastodon" family="brands" slot="start"></wa-mpc-icon>
     Mastodon
   </wa-button>
   <wa-button variant="brand" href="https://www.threads.com/@web.awesome" rel="noopener noreferrer" target="_blank">
-    <wa-icon name="threads" family="brands" slot="start"></wa-icon>
+    <wa-mpc-icon name="threads" family="brands" slot="start"></wa-mpc-icon>
     Threads
   </wa-button>
 </div>

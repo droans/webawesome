@@ -35,10 +35,10 @@ Stacks are well suited for forms, text, and ensuring consistent spacing between 
 ```html {.example}
 <div class="wa-stack">
   <wa-input label="Email">
-    <wa-icon slot="start" name="envelope" variant="regular"></wa-icon>
+    <wa-mpc-icon slot="start" name="envelope" variant="regular"></wa-mpc-icon>
   </wa-input>
   <wa-input label="Password" type="password">
-    <wa-icon slot="start" name="lock" variant="regular"></wa-icon>
+    <wa-mpc-icon slot="start" name="lock" variant="regular"></wa-mpc-icon>
   </wa-input>
   <wa-checkbox>Remember me on this device</wa-checkbox>
   <wa-button>Log In</wa-button>

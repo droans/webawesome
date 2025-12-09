@@ -682,7 +682,7 @@ describe('<wa-tree>', () => {
           <wa-tree>
             <wa-tree-item>
               Item 1
-              <wa-icon name="1-circle" slot="expand-icon"></wa-icon>
+              <wa-mpc-icon name="1-circle" slot="expand-icon"></wa-mpc-icon>
               <wa-tree-item> Item A </wa-tree-item>
             </wa-tree-item>
             <wa-tree-item>

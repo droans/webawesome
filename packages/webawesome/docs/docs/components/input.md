@@ -111,22 +111,22 @@ The `type` attribute controls the type of input the browser renders.
 
 ### Start & End Decorations
 
-Use the `start` and `end` slots to add presentational elements like `<wa-icon>` within the input.
+Use the `start` and `end` slots to add presentational elements like `<wa-mpc-icon>` within the input.
 
 ```html {.example}
 <wa-input placeholder="Small" size="small">
-  <wa-icon name="house" slot="start"></wa-icon>
-  <wa-icon name="comment" slot="end"></wa-icon>
+  <wa-mpc-icon name="house" slot="start"></wa-mpc-icon>
+  <wa-mpc-icon name="comment" slot="end"></wa-mpc-icon>
 </wa-input>
 <br />
 <wa-input placeholder="Medium" size="medium">
-  <wa-icon name="house" slot="start"></wa-icon>
-  <wa-icon name="comment" slot="end"></wa-icon>
+  <wa-mpc-icon name="house" slot="start"></wa-mpc-icon>
+  <wa-mpc-icon name="comment" slot="end"></wa-mpc-icon>
 </wa-input>
 <br />
 <wa-input placeholder="Large" size="large">
-  <wa-icon name="house" slot="start"></wa-icon>
-  <wa-icon name="comment" slot="end"></wa-icon>
+  <wa-mpc-icon name="house" slot="start"></wa-mpc-icon>
+  <wa-mpc-icon name="comment" slot="end"></wa-mpc-icon>
 </wa-input>
 ```
 

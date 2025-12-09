@@ -33,8 +33,8 @@ Use the `expand-icon` and `collapse-icon` slots to change the expand and collaps
 
 ```html {.example}
 <wa-details summary="Toggle Me" class="custom-icons">
-  <wa-icon name="square-plus" slot="expand-icon" variant="regular"></wa-icon>
-  <wa-icon name="square-minus" slot="collapse-icon" variant="regular"></wa-icon>
+  <wa-mpc-icon name="square-plus" slot="expand-icon" variant="regular"></wa-mpc-icon>
+  <wa-mpc-icon name="square-minus" slot="collapse-icon" variant="regular"></wa-mpc-icon>
 
   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
   aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.

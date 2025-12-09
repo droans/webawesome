@@ -14,15 +14,15 @@ Dropdowns are designed to work well with [dropdown items](/docs/components/dropd
   <wa-button slot="trigger" with-caret>Dropdown</wa-button>
 
   <wa-dropdown-item>
-    <wa-icon slot="icon" name="scissors"></wa-icon>
+    <wa-mpc-icon slot="icon" name="scissors"></wa-mpc-icon>
     Cut
   </wa-dropdown-item>
   <wa-dropdown-item>
-    <wa-icon slot="icon" name="copy"></wa-icon>
+    <wa-mpc-icon slot="icon" name="copy"></wa-mpc-icon>
     Copy
   </wa-dropdown-item>
   <wa-dropdown-item>
-    <wa-icon slot="icon" name="paste"></wa-icon>
+    <wa-mpc-icon slot="icon" name="paste"></wa-mpc-icon>
     Paste
   </wa-dropdown-item>
   <wa-divider></wa-divider>
@@ -36,7 +36,7 @@ Dropdowns are designed to work well with [dropdown items](/docs/components/dropd
   <wa-dropdown-item type="checkbox" checked>Word Wrap</wa-dropdown-item>
   <wa-divider></wa-divider>
   <wa-dropdown-item variant="danger">
-    <wa-icon slot="icon" name="trash"></wa-icon>
+    <wa-mpc-icon slot="icon" name="trash"></wa-mpc-icon>
     Delete
   </wa-dropdown-item>
 </wa-dropdown>
@@ -82,22 +82,22 @@ Use the `icon` slot to add icons to [dropdown items](/docs/components/dropdown-i
   <wa-button slot="trigger" with-caret>Edit</wa-button>
 
   <wa-dropdown-item value="cut">
-    <wa-icon slot="icon" name="scissors"></wa-icon>
+    <wa-mpc-icon slot="icon" name="scissors"></wa-mpc-icon>
     Cut
   </wa-dropdown-item>
 
   <wa-dropdown-item value="copy">
-    <wa-icon slot="icon" name="copy"></wa-icon>
+    <wa-mpc-icon slot="icon" name="copy"></wa-mpc-icon>
     Copy
   </wa-dropdown-item>
 
   <wa-dropdown-item value="paste">
-    <wa-icon slot="icon" name="paste"></wa-icon>
+    <wa-mpc-icon slot="icon" name="paste"></wa-mpc-icon>
     Paste
   </wa-dropdown-item>
 
   <wa-dropdown-item value="delete" variant="danger">
-    <wa-icon slot="icon" name="trash"></wa-icon>
+    <wa-mpc-icon slot="icon" name="trash"></wa-mpc-icon>
     Delete
   </wa-dropdown-item>
 </wa-dropdown>
@@ -207,12 +207,12 @@ Add `variant="danger"` to any [dropdown item](/docs/components/dropdown-item) to
   <wa-button slot="trigger" with-caret>Project</wa-button>
 
   <wa-dropdown-item value="share">
-    <wa-icon slot="icon" name="share"></wa-icon>
+    <wa-mpc-icon slot="icon" name="share"></wa-mpc-icon>
     Share
   </wa-dropdown-item>
 
   <wa-dropdown-item value="preferences">
-    <wa-icon slot="icon" name="gear"></wa-icon>
+    <wa-mpc-icon slot="icon" name="gear"></wa-mpc-icon>
     Preferences
   </wa-dropdown-item>
 
@@ -221,12 +221,12 @@ Add `variant="danger"` to any [dropdown item](/docs/components/dropdown-item) to
   <h3>Danger zone</h3>
 
   <wa-dropdown-item value="archive">
-    <wa-icon slot="icon" name="archive"></wa-icon>
+    <wa-mpc-icon slot="icon" name="archive"></wa-mpc-icon>
     Archive
   </wa-dropdown-item>
 
   <wa-dropdown-item value="delete" variant="danger">
-    <wa-icon slot="icon" name="trash"></wa-icon>
+    <wa-mpc-icon slot="icon" name="trash"></wa-mpc-icon>
     Delete
   </wa-dropdown-item>
 </wa-dropdown>
@@ -240,7 +240,7 @@ The preferred placement of the dropdown can be set with the `placement` attribut
 <wa-dropdown placement="right-start">
   <wa-button slot="trigger">
     File formats
-    <wa-icon slot="end" name="chevron-right"></wa-icon>
+    <wa-mpc-icon slot="end" name="chevron-right"></wa-mpc-icon>
   </wa-button>
 
   <wa-dropdown-item value="pdf">PDF Document</wa-dropdown-item>

@@ -272,7 +272,7 @@ You can target the `divider` part to apply CSS properties to the divider. To add
 
 ```html {.example}
 <wa-split-panel style="--divider-width: 20px;">
-  <wa-icon slot="divider" name="grip-vertical" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="divider" name="grip-vertical" variant="solid"></wa-mpc-icon>
   <div
     slot="start"
     style="
@@ -307,7 +307,7 @@ Here's a more elaborate example that changes the divider's color and width and a
 ```html {.example}
 <div class="split-panel-divider">
   <wa-split-panel>
-    <wa-icon slot="divider" name="grip-vertical" variant="solid"></wa-icon>
+    <wa-mpc-icon slot="divider" name="grip-vertical" variant="solid"></wa-mpc-icon>
     <div
       slot="start"
       style="
@@ -346,7 +346,7 @@ Here's a more elaborate example that changes the divider's color and width and a
     background-color: var(--wa-color-red-50);
   }
 
-  .split-panel-divider wa-icon {
+  .split-panel-divider wa-mpc-icon {
     position: absolute;
     border-radius: var(--wa-border-radius-l);
     background: var(--wa-color-red-50);
@@ -358,7 +358,7 @@ Here's a more elaborate example that changes the divider's color and width and a
     background-color: var(--wa-color-blue-50);
   }
 
-  .split-panel-divider wa-split-panel:focus-within wa-icon {
+  .split-panel-divider wa-split-panel:focus-within wa-mpc-icon {
     background-color: var(--wa-color-blue-50);
     color: white;
   }

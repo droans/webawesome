@@ -13,7 +13,7 @@ import styles from './zoomable-frame.css';
  * @status stable
  * @since 3.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @slot zoom-in-icon - The slot that contains the zoom in icon.
  * @slot zoom-out-icon - The slot that contains the zoom out icon.
@@ -221,7 +221,7 @@ export default class WaZoomableFrame extends WebAwesomeElement {
                 ?disabled=${this.isZoomOutDisabled()}
               >
                 <slot name="zoom-out-icon">
-                  <wa-icon name="minus" label="Zoom out"></wa-icon>
+                  <wa-mpc-icon name="minus" label="Zoom out"></wa-mpc-icon>
                 </slot>
               </button>
               <span>${this.localize.number(this.zoom, { style: 'percent', maximumFractionDigits: 1 })}</span>
@@ -232,7 +232,7 @@ export default class WaZoomableFrame extends WebAwesomeElement {
                 ?disabled=${this.isZoomInDisabled()}
               >
                 <slot name="zoom-in-icon">
-                  <wa-icon name="plus" label="Zoom in"></wa-icon>
+                  <wa-mpc-icon name="plus" label="Zoom in"></wa-mpc-icon>
                 </slot>
               </button>
             </div>

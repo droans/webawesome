@@ -80,13 +80,13 @@ Grids work especially well for card lists and content designed for browsing.
   <wa-card>
     <div class="wa-flank">
       <wa-avatar shape="rounded">
-        <wa-icon slot="icon" name="globe"></wa-icon>
+        <wa-mpc-icon slot="icon" name="globe"></wa-mpc-icon>
       </wa-avatar>
       <div class="wa-stack wa-gap-3xs">
         <span class="wa-caption-xs">Population (Zion)</span>
         <span class="wa-cluster wa-gap-xs">
           <span class="wa-heading-2xl">251,999</span>
-          <wa-badge variant="danger">-3%&nbsp;<wa-icon name="arrow-trend-down"></wa-icon></wa-badge>
+          <wa-badge variant="danger">-3%&nbsp;<wa-mpc-icon name="arrow-trend-down"></wa-mpc-icon></wa-badge>
         </span>
       </div>
     </div>
@@ -94,13 +94,13 @@ Grids work especially well for card lists and content designed for browsing.
   <wa-card>
     <div class="wa-flank">
       <wa-avatar shape="rounded">
-        <wa-icon slot="icon" name="brain-circuit"></wa-icon>
+        <wa-mpc-icon slot="icon" name="brain-circuit"></wa-mpc-icon>
       </wa-avatar>
       <div class="wa-stack wa-gap-3xs">
         <span class="wa-caption-xs">Minds Freed</span>
         <span class="wa-cluster wa-gap-xs">
           <span class="wa-heading-2xl">0.36%</span>
-          <wa-badge variant="success">+0.03%&nbsp;<wa-icon name="arrow-trend-up"></wa-icon></wa-badge>
+          <wa-badge variant="success">+0.03%&nbsp;<wa-mpc-icon name="arrow-trend-up"></wa-mpc-icon></wa-badge>
         </span>
       </div>
     </div>
@@ -108,13 +108,13 @@ Grids work especially well for card lists and content designed for browsing.
   <wa-card>
     <div class="wa-flank">
       <wa-avatar shape="rounded">
-        <wa-icon slot="icon" name="robot"></wa-icon>
+        <wa-mpc-icon slot="icon" name="robot"></wa-mpc-icon>
       </wa-avatar>
       <div class="wa-stack wa-gap-3xs">
         <span class="wa-caption-xs">Agents Discovered</span>
         <span class="wa-cluster wa-gap-xs">
           <span class="wa-heading-2xl">3</span>
-          <wa-badge variant="neutral">±0%&nbsp;<wa-icon name="wave-triangle"></wa-icon></wa-badge>
+          <wa-badge variant="neutral">±0%&nbsp;<wa-mpc-icon name="wave-triangle"></wa-mpc-icon></wa-badge>
         </span>
       </div>
     </div>
@@ -122,13 +122,13 @@ Grids work especially well for card lists and content designed for browsing.
   <wa-card>
     <div class="wa-flank">
       <wa-avatar shape="rounded">
-        <wa-icon slot="icon" name="spaghetti-monster-flying"></wa-icon>
+        <wa-mpc-icon slot="icon" name="spaghetti-monster-flying"></wa-mpc-icon>
       </wa-avatar>
       <div class="wa-stack wa-gap-3xs">
         <span class="wa-caption-xs">Sentinels Controlled</span>
         <span class="wa-cluster wa-gap-xs">
           <span class="wa-heading-2xl">208</span>
-          <wa-badge variant="success">+1%&nbsp;<wa-icon name="arrow-trend-up"></wa-icon></wa-badge>
+          <wa-badge variant="success">+1%&nbsp;<wa-mpc-icon name="arrow-trend-up"></wa-mpc-icon></wa-badge>
         </span>
       </div>
     </div>
@@ -136,7 +136,7 @@ Grids work especially well for card lists and content designed for browsing.
 </div>
 
 <style>
-  wa-badge > wa-icon {
+  wa-badge > wa-mpc-icon {
     color: color-mix(in oklab, currentColor, transparent 40%);
   }
 </style>

@@ -173,8 +173,8 @@ Use the `expand-icon` and `collapse-icon` slots to change the expand and collaps
 
 ```html {.example}
 <wa-tree class="custom-icons">
-  <wa-icon name="square-plus" variant="solid" slot="expand-icon"></wa-icon>
-  <wa-icon name="square-minus" variant="solid" slot="collapse-icon"></wa-icon>
+  <wa-mpc-icon name="square-plus" variant="solid" slot="expand-icon"></wa-mpc-icon>
+  <wa-mpc-icon name="square-minus" variant="solid" slot="collapse-icon"></wa-mpc-icon>
 
   <wa-tree-item>
     Deciduous
@@ -218,39 +218,39 @@ Decorative icons can be used before labels to provide hints for each node.
 ```html {.example}
 <wa-tree class="tree-with-icons">
   <wa-tree-item expanded>
-    <wa-icon name="folder" variant="regular"></wa-icon>
+    <wa-mpc-icon name="folder" variant="regular"></wa-mpc-icon>
     Documents
 
     <wa-tree-item>
-      <wa-icon name="folder" variant="regular"> </wa-icon>
+      <wa-mpc-icon name="folder" variant="regular"> </wa-mpc-icon>
       Photos
       <wa-tree-item>
-        <wa-icon name="image" variant="regular"></wa-icon>
+        <wa-mpc-icon name="image" variant="regular"></wa-mpc-icon>
         birds.jpg
       </wa-tree-item>
       <wa-tree-item>
-        <wa-icon name="image" variant="regular"></wa-icon>
+        <wa-mpc-icon name="image" variant="regular"></wa-mpc-icon>
         kitten.jpg
       </wa-tree-item>
       <wa-tree-item>
-        <wa-icon name="image" variant="regular"></wa-icon>
+        <wa-mpc-icon name="image" variant="regular"></wa-mpc-icon>
         puppy.jpg
       </wa-tree-item>
     </wa-tree-item>
 
     <wa-tree-item>
-      <wa-icon name="folder" variant="regular"></wa-icon>
+      <wa-mpc-icon name="folder" variant="regular"></wa-mpc-icon>
       Writing
       <wa-tree-item>
-        <wa-icon name="file" variant="regular"></wa-icon>
+        <wa-mpc-icon name="file" variant="regular"></wa-mpc-icon>
         draft.txt
       </wa-tree-item>
       <wa-tree-item>
-        <wa-icon name="file-pdf" variant="regular"></wa-icon>
+        <wa-mpc-icon name="file-pdf" variant="regular"></wa-mpc-icon>
         final.pdf
       </wa-tree-item>
       <wa-tree-item>
-        <wa-icon name="file-lines" variant="regular"></wa-icon>
+        <wa-mpc-icon name="file-lines" variant="regular"></wa-mpc-icon>
         sales.xls
       </wa-tree-item>
     </wa-tree-item>

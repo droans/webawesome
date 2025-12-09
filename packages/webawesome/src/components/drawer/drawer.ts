@@ -255,12 +255,12 @@ export default class WaDrawer extends WebAwesomeElement {
                     appearance="plain"
                     @click="${(event: PointerEvent) => this.requestClose(event.target as Element)}"
                   >
-                    <wa-icon
+                    <wa-mpc-icon
                       name="xmark"
                       label=${this.localize.term('close')}
                       library="system"
                       variant="solid"
-                    ></wa-icon>
+                    ></wa-mpc-icon>
                   </wa-button>
                 </div>
               </header>

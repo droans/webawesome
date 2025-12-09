@@ -38,17 +38,17 @@ For websites, you'll probably want to use links instead. You can make any breadc
 
 ### Start & End Decorations
 
-Use the `start` and `end` slots to add presentational elements like `<wa-icon>` next to any breadcrumb item.
+Use the `start` and `end` slots to add presentational elements like `<wa-mpc-icon>` next to any breadcrumb item.
 
 ```html {.example}
 <wa-breadcrumb>
   <wa-breadcrumb-item>
-    <wa-icon slot="start" name="house"></wa-icon>
+    <wa-mpc-icon slot="start" name="house"></wa-mpc-icon>
     Home
   </wa-breadcrumb-item>
   <wa-breadcrumb-item>Articles</wa-breadcrumb-item>
   <wa-breadcrumb-item>
-    <wa-icon slot="end" name="tree-palm"></wa-icon>
+    <wa-mpc-icon slot="end" name="tree-palm"></wa-mpc-icon>
     Traveling
   </wa-breadcrumb-item>
 </wa-breadcrumb>
@@ -60,7 +60,7 @@ Use the `separator` slot to change the separator that goes between breadcrumb it
 
 ```html {.example}
 <wa-breadcrumb>
-  <wa-icon slot="separator" name="angles-right" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="separator" name="angles-right" variant="solid"></wa-mpc-icon>
   <wa-breadcrumb-item>First</wa-breadcrumb-item>
   <wa-breadcrumb-item>Second</wa-breadcrumb-item>
   <wa-breadcrumb-item>Third</wa-breadcrumb-item>
@@ -69,7 +69,7 @@ Use the `separator` slot to change the separator that goes between breadcrumb it
 <br />
 
 <wa-breadcrumb>
-  <wa-icon slot="separator" name="arrow-right" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="separator" name="arrow-right" variant="solid"></wa-mpc-icon>
   <wa-breadcrumb-item>First</wa-breadcrumb-item>
   <wa-breadcrumb-item>Second</wa-breadcrumb-item>
   <wa-breadcrumb-item>Third</wa-breadcrumb-item>
@@ -107,7 +107,7 @@ Breadcrumb labels match the color set on `<wa-breadcrumb-item>`. Content in the 
 </style>
 <wa-breadcrumb class="redcrumbs">
   <wa-breadcrumb-item>
-    <wa-icon slot="start" name="house" variant="solid"></wa-icon>
+    <wa-mpc-icon slot="start" name="house" variant="solid"></wa-mpc-icon>
     Home
   </wa-breadcrumb-item>
   <wa-breadcrumb-item>Articles</wa-breadcrumb-item>
@@ -125,7 +125,7 @@ Dropdown menus can be placed in the default slot to provide additional options.
   <wa-breadcrumb-item>
     <wa-dropdown>
       <wa-button slot="trigger" size="small" appearance="filled" pill>
-        <wa-icon label="More options" name="ellipsis" variant="solid"></wa-icon>
+        <wa-mpc-icon label="More options" name="ellipsis" variant="solid"></wa-mpc-icon>
       </wa-button>
       <wa-dropdown-item type="checkbox" checked>Web Design</wa-dropdown-item>
       <wa-dropdown-item type="checkbox">Web Development</wa-dropdown-item>
@@ -148,7 +148,7 @@ Alternatively, you can place dropdown menus in a `start` or `end` slot.
     Web Design
     <wa-dropdown slot="end">
       <wa-button slot="trigger" size="small" appearance="filled" pill>
-        <wa-icon label="More options" name="ellipsis" variant="solid"></wa-icon>
+        <wa-mpc-icon label="More options" name="ellipsis" variant="solid"></wa-mpc-icon>
       </wa-button>
       <wa-dropdown-item type="checkbox" checked>Web Design</wa-dropdown-item>
       <wa-dropdown-item type="checkbox">Web Development</wa-dropdown-item>

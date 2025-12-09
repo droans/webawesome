@@ -244,7 +244,7 @@ When providing fallback content inside of `<slot>` elements, avoid adding parts,
 
 ```html
 <slot name="icon">
-  <wa-icon part="close-icon"></wa-icon>
+  <wa-mpc-icon part="close-icon"></wa-mpc-icon>
 </slot>
 ```
 
@@ -332,7 +332,7 @@ When composing elements, use `part` to export the host element and `exportparts`
 render() {
   return html`
     <div part="base">
-      <wa-icon part="icon" exportparts="base:icon__base" ...></wa-icon>
+      <wa-mpc-icon part="icon" exportparts="base:icon__base" ...></wa-mpc-icon>
     </div>
   `;
 }
@@ -344,7 +344,7 @@ This results in a consistent, easy to understand structure for parts. In this ex
 
 TL;DR – a component is a dependency if and only if it's rendered inside another component's shadow root.
 
-Many Web Awesome components use other Web Awesome components internally. For example, `<wa-button>` uses both `<wa-icon>` and `<wa-spinner>` for its caret icon and loading state, respectively. Since these components appear in the button's shadow root, they are considered dependencies of Button. Since dependencies are automatically loaded, users only need to import the button and everything will work as expected.
+Many Web Awesome components use other Web Awesome components internally. For example, `<wa-button>` uses both `<wa-mpc-icon>` and `<wa-spinner>` for its caret icon and loading state, respectively. Since these components appear in the button's shadow root, they are considered dependencies of Button. Since dependencies are automatically loaded, users only need to import the button and everything will work as expected.
 
 The rule of thumb for dependencies is: if a component is rendered _inside_ a host element's shadow root OR if the component is required to be slotted in by the user (e.g. `<wa-radio-group>` + `<wa-radio>`), it's a dependency.
 
@@ -364,10 +364,10 @@ Form controls should support submission and validation through the following con
 
 ### System Icons
 
-Avoid inlining SVG icons inside of templates. If a component requires an icon, make sure `<wa-icon>` is a dependency of the component and use the [system library](/docs/components/icon#customizing-the-system-library):
+Avoid inlining SVG icons inside of templates. If a component requires an icon, make sure `<wa-mpc-icon>` is a dependency of the component and use the [system library](/docs/components/icon#customizing-the-system-library):
 
 ```html
-<wa-icon library="system" name="..." variant="..."></wa-icon>
+<wa-mpc-icon library="system" name="..." variant="..."></wa-mpc-icon>
 ```
 
 This will render the icons instantly whereas the default library will fetch them from a remote source. If an icon isn't available in the system library, you will need to add it to `library.system.ts`. Using the system library ensures that all icons load instantly and are customizable by users who wish to provide a custom resolver for the system library.

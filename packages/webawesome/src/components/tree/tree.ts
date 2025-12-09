@@ -59,8 +59,8 @@ function syncCheckboxes(changedTreeItem: WaTreeItem, initialSync = false) {
  * @event {{ selection: WaTreeItem[] }} wa-selection-change - Emitted when a tree item is selected or deselected.
  *
  * @slot - The default slot.
- * @slot expand-icon - The icon to show when the tree item is expanded. Works best with `<wa-icon>`.
- * @slot collapse-icon - The icon to show when the tree item is collapsed. Works best with `<wa-icon>`.
+ * @slot expand-icon - The icon to show when the tree item is expanded. Works best with `<wa-mpc-icon>`.
+ * @slot collapse-icon - The icon to show when the tree item is collapsed. Works best with `<wa-mpc-icon>`.
  *
  * @csspart base - The component's base wrapper.
  *

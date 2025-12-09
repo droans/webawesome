@@ -36,19 +36,19 @@ Splits are especially helpful for navigation, header, and footer layouts.
   <div class="wa-split:column">
     <div class="wa-stack">
       <wa-button appearance="plain">
-        <wa-icon name="house" label="Home"></wa-icon>
+        <wa-mpc-icon name="house" label="Home"></wa-mpc-icon>
       </wa-button>
       <wa-button appearance="plain">
-        <wa-icon name="calendar" label="Calendar"></wa-icon>
+        <wa-mpc-icon name="calendar" label="Calendar"></wa-mpc-icon>
       </wa-button>
       <wa-button appearance="plain">
-        <wa-icon name="envelope" label="Mail"></wa-icon>
+        <wa-mpc-icon name="envelope" label="Mail"></wa-mpc-icon>
       </wa-button>
     </div>
     <div class="wa-stack">
       <wa-divider></wa-divider>
       <wa-button appearance="plain">
-        <wa-icon name="right-from-bracket" label="Sign Out"></wa-icon>
+        <wa-mpc-icon name="right-from-bracket" label="Sign Out"></wa-mpc-icon>
       </wa-button>
     </div>
   </div>
@@ -68,7 +68,7 @@ Splits are especially helpful for navigation, header, and footer layouts.
 ```html {.example}
 <div class="wa-stack">
   <div class="wa-split">
-    <wa-icon name="web-awesome" label="Web Awesome" class="wa-font-size-xl"></wa-icon>
+    <wa-mpc-icon name="web-awesome" label="Web Awesome" class="wa-font-size-xl"></wa-mpc-icon>
     <div class="wa-cluster">
       <wa-button>Sign Up</wa-button>
       <wa-button appearance="outlined">Log In</wa-button>

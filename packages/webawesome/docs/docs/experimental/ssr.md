@@ -77,7 +77,7 @@ const rating = document.querySelector('wa-rating');
 await customElements.whenDefined('wa-rating');
 await rating.updateComplete;
 
-rating.getSymbol = () => '<wa-icon name="heart" variant="solid"></wa-icon>';
+rating.getSymbol = () => '<wa-mpc-icon name="heart" variant="solid"></wa-mpc-icon>';
 ```
 
 ### Usage with Turbo
@@ -115,6 +115,6 @@ function fixDeclarativeShadowDOM(e) {
 Here are some known issues and things we're still working on.
 
 - `@shoelace-style/localize` (our localization library) has no way to set a language currently so it always falls back to `en`.
-- `<wa-icon>` has no fallback if there's no JS besides a blank `<svg>`. There's perhaps some backend mechanisms we can use to fetch. But requires altering APIs. Should also have a way to set height / widths, but we don't want to increase pain for SSR users.
+- `<wa-mpc-icon>` has no fallback if there's no JS besides a blank `<svg>`. There's perhaps some backend mechanisms we can use to fetch. But requires altering APIs. Should also have a way to set height / widths, but we don't want to increase pain for SSR users.
 - `<wa-qr-code>` QR Code will not error on the backend and will render a blank canvas at the appropriate size, but will not render the canvas until the client component connects.
 - `setBasePath` and `kit codes` may need reconfiguring to work with SSR.

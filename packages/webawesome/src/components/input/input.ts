@@ -21,11 +21,11 @@ import styles from './input.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @slot label - The input's label. Alternatively, you can use the `label` attribute.
- * @slot start - An element, such as `<wa-icon>`, placed at the start of the input control.
- * @slot end - An element, such as `<wa-icon>`, placed at the end of the input control.
+ * @slot start - An element, such as `<wa-mpc-icon>`, placed at the start of the input control.
+ * @slot end - An element, such as `<wa-mpc-icon>`, placed at the end of the input control.
  * @slot clear-icon - An icon to use in lieu of the default clear icon.
  * @slot show-password-icon - An icon to use in lieu of the default show password icon.
  * @slot hide-password-icon - An icon to use in lieu of the default hide password icon.
@@ -398,7 +398,7 @@ export default class WaInput extends WebAwesomeFormAssociatedElement {
                 tabindex="-1"
               >
                 <slot name="clear-icon">
-                  <wa-icon name="circle-xmark" library="system" variant="regular"></wa-icon>
+                  <wa-mpc-icon name="circle-xmark" library="system" variant="regular"></wa-mpc-icon>
                 </slot>
               </button>
             `
@@ -416,12 +416,12 @@ export default class WaInput extends WebAwesomeFormAssociatedElement {
                 ${!this.passwordVisible
                   ? html`
                       <slot name="show-password-icon">
-                        <wa-icon name="eye" library="system" variant="regular"></wa-icon>
+                        <wa-mpc-icon name="eye" library="system" variant="regular"></wa-mpc-icon>
                       </slot>
                     `
                   : html`
                       <slot name="hide-password-icon">
-                        <wa-icon name="eye-slash" library="system" variant="regular"></wa-icon>
+                        <wa-mpc-icon name="eye-slash" library="system" variant="regular"></wa-mpc-icon>
                       </slot>
                     `}
               </button>

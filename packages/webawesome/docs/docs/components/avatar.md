@@ -44,15 +44,15 @@ When no image or initials are set, an icon will be shown. The default avatar sho
 
 ```html {.example}
 <wa-avatar label="Avatar with an image icon">
-  <wa-icon slot="icon" name="image" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="icon" name="image" variant="solid"></wa-mpc-icon>
 </wa-avatar>
 
 <wa-avatar label="Avatar with an archive icon">
-  <wa-icon slot="icon" name="archive" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="icon" name="archive" variant="solid"></wa-mpc-icon>
 </wa-avatar>
 
 <wa-avatar label="Avatar with a briefcase icon">
-  <wa-icon slot="icon" name="briefcase" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="icon" name="briefcase" variant="solid"></wa-mpc-icon>
 </wa-avatar>
 ```
 

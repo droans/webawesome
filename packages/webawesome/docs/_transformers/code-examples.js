@@ -47,7 +47,7 @@ export function codeExamplesTransformer(options = {}) {
                 ${preview}
               </div>
               <div class="code-example-resizer" aria-hidden="true">
-                <wa-icon name="grip-lines-vertical"></wa-icon>
+                <wa-mpc-icon name="grip-lines-vertical"></wa-mpc-icon>
               </div>
             </div>
             <div class="code-example-source" id="${id}">
@@ -64,7 +64,7 @@ export function codeExamplesTransformer(options = {}) {
                     aria-controls="${id}"
                   >
                     Code
-                    <wa-icon name="chevron-down"></wa-icon>
+                    <wa-mpc-icon name="chevron-down"></wa-mpc-icon>
                   </button>
 
                   ${
@@ -72,7 +72,7 @@ export function codeExamplesTransformer(options = {}) {
                       ? ''
                       : `
                         <button class="code-example-pen" type="button">
-                          <wa-icon name="pen-to-square"></wa-icon>
+                          <wa-mpc-icon name="pen-to-square"></wa-mpc-icon>
                           Edit
                         </button>
                       `

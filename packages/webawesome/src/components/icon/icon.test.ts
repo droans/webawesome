@@ -22,7 +22,7 @@ const testLibraryIcons = {
   'bad-icon': `<div></div>`,
 };
 
-describe('<wa-icon>', () => {
+describe('<wa-mpc-icon>', () => {
   before(() => {
     registerIconLibrary('test-library', {
       resolver: (name: keyof typeof testLibraryIcons) => {
@@ -44,7 +44,7 @@ describe('<wa-icon>', () => {
     describe(`with "${fixture.type}" rendering`, () => {
       describe('defaults ', () => {
         it('default properties', async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon></wa-mpc-icon> `);
 
           expect(el.name).to.be.undefined;
           expect(el.src).to.be.undefined;
@@ -53,7 +53,7 @@ describe('<wa-icon>', () => {
         });
 
         it('renders pre-loaded system icons and emits wa-load event', async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon library="system"></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon library="system"></wa-mpc-icon> `);
           const listener = oneEvent(el, 'wa-load') as Promise<WaLoadEvent>;
 
           el.name = 'check';
@@ -65,12 +65,12 @@ describe('<wa-icon>', () => {
         });
 
         it('the icon is accessible', async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon library="system" name="check"></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon library="system" name="check"></wa-mpc-icon> `);
           await expect(el).to.be.accessible();
         });
 
         it('the icon has the correct default aria attributes', async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon library="system" name="check"></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon library="system" name="check"></wa-mpc-icon> `);
 
           expect(el.getAttribute('role')).to.be.null;
           expect(el.getAttribute('aria-label')).to.be.null;
@@ -82,7 +82,7 @@ describe('<wa-icon>', () => {
         it('the icon has the correct default aria attributes', async () => {
           const fakeLabel = 'a label';
           const el = await fixture<WaIcon>(html`
-            <wa-icon label="${fakeLabel}" library="system" name="check"></wa-icon>
+            <wa-mpc-icon label="${fakeLabel}" library="system" name="check"></wa-mpc-icon>
           `);
 
           expect(el.getAttribute('role')).to.equal('img');
@@ -94,7 +94,7 @@ describe('<wa-icon>', () => {
       describe('when a valid src is provided', () => {
         it('the svg is rendered', async () => {
           const fakeId = 'test-src';
-          const el = await fixture<WaIcon>(html` <wa-icon></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon></wa-mpc-icon> `);
 
           const listener = oneEvent(el, 'wa-load');
           el.src = `data:image/svg+xml,${encodeURIComponent(`<svg id="${fakeId}"></svg>`)}`;
@@ -110,7 +110,7 @@ describe('<wa-icon>', () => {
 
       describe('new library', () => {
         it('renders icons from the new library and emits wa-load event', async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon library="test-library"></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon library="test-library"></wa-mpc-icon> `);
           const listener = oneEvent(el, 'wa-load') as Promise<WaLoadEvent>;
 
           el.name = 'test-icon1';
@@ -122,7 +122,9 @@ describe('<wa-icon>', () => {
         });
 
         it('runs mutator from new library', async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon library="test-library" name="test-icon1"></wa-icon> `);
+          const el = await fixture<WaIcon>(html`
+            <wa-mpc-icon library="test-library" name="test-icon1"></wa-mpc-icon>
+          `);
           await elementUpdated(el);
           await elementUpdated(el);
           await aTimeout(1);
@@ -134,7 +136,7 @@ describe('<wa-icon>', () => {
 
       describe('negative cases', () => {
         it('emits wa-error when the file cant be retrieved', async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon library="test-library"></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon library="test-library"></wa-mpc-icon> `);
           const listener = oneEvent(el, 'wa-error') as Promise<WaErrorEvent>;
 
           el.name = 'bad-request';
@@ -146,7 +148,7 @@ describe('<wa-icon>', () => {
         });
 
         it("emits wa-error when there isn't an svg element in the registered icon", async () => {
-          const el = await fixture<WaIcon>(html` <wa-icon library="test-library"></wa-icon> `);
+          const el = await fixture<WaIcon>(html` <wa-mpc-icon library="test-library"></wa-mpc-icon> `);
           const listener = oneEvent(el, 'wa-error') as Promise<WaErrorEvent>;
 
           el.name = 'bad-icon';
@@ -167,7 +169,7 @@ describe('<wa-icon>', () => {
             spriteSheet: true,
           });
 
-          const el = await fixture<WaIcon>(html`<wa-icon name="arrow-left" library="sprite"></wa-icon>`);
+          const el = await fixture<WaIcon>(html`<wa-mpc-icon name="arrow-left" library="sprite"></wa-mpc-icon>`);
 
           await elementUpdated(el);
 
@@ -194,7 +196,7 @@ describe('<wa-icon>', () => {
             spriteSheet: true,
           });
 
-          const el = await fixture<WaIcon>(html`<wa-icon name="non-existent" library="sprite"></wa-icon>`);
+          const el = await fixture<WaIcon>(html`<wa-mpc-icon name="non-existent" library="sprite"></wa-mpc-icon>`);
 
           await elementUpdated(el);
 
@@ -223,7 +225,7 @@ describe('<wa-icon>', () => {
             spriteSheet: true,
           });
 
-          const el = await fixture<WaIcon>(html`<wa-icon name="bad-icon" library="sprite"></wa-icon>`);
+          const el = await fixture<WaIcon>(html`<wa-mpc-icon name="bad-icon" library="sprite"></wa-mpc-icon>`);
 
           const href = el.shadowRoot!.querySelector('use')?.getAttribute('href');
           expect(href).to.equal('/docs/assets/images/sprite.svg#bad-icon');
@@ -242,7 +244,7 @@ describe('<wa-icon>', () => {
             spriteSheet: true,
           });
 
-          const el = await fixture<WaIcon>(html`<wa-icon name="bad-icon" library="sprite"></wa-icon>`);
+          const el = await fixture<WaIcon>(html`<wa-mpc-icon name="bad-icon" library="sprite"></wa-mpc-icon>`);
           const listener = oneEvent(el, 'wa-error') as Promise<WaErrorEvent>;
 
           el.name = 'bad-icon';

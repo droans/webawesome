@@ -18,7 +18,7 @@ import styles from './rating.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @event change - Emitted when the rating's value changes.
  * @event {{ phase: 'start' | 'move' | 'end', value: number }} wa-hover - Emitted when the user hovers over a value. The
@@ -66,12 +66,12 @@ export default class WaRating extends WebAwesomeElement {
   /**
    * A function that customizes the symbol to be rendered. The first and only argument is the rating's current value.
    * The function should return a string containing trusted HTML of the symbol to render at the specified value. Works
-   * well with `<wa-icon>` elements.
+   * well with `<wa-mpc-icon>` elements.
    */
   @property() getSymbol: (value: number, isSelected: boolean) => string = (_value, isSelected) => {
     return isSelected
-      ? '<wa-icon name="star" library="system" variant="solid"></wa-icon>'
-      : '<wa-icon name="star" library="system" variant="regular"></wa-icon>';
+      ? '<wa-mpc-icon name="star" library="system" variant="solid"></wa-mpc-icon>'
+      : '<wa-mpc-icon name="star" library="system" variant="regular"></wa-mpc-icon>';
   };
 
   /** The component's size. */

@@ -137,7 +137,7 @@ layout: page
     }
   }
   .icon-heading {
-    > wa-icon {
+    > wa-mpc-icon {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -201,7 +201,7 @@ layout: page
     & h3 {
       font-size: 1rem;
     }
-    & .icon-heading + wa-icon {
+    & .icon-heading + wa-mpc-icon {
       color: var(--wa-color-text-quiet);
     }
     & p {
@@ -216,7 +216,7 @@ layout: page
     --spacing: 1.25rem;
     height: 100%;
 
-    & .icon-heading wa-icon {
+    & .icon-heading wa-mpc-icon {
       background-color: var(--wa-color-brand-fill-normal);
       color: var(--wa-color-brand-on-normal);
     }
@@ -243,7 +243,7 @@ layout: page
             <p>Unlock Pro-only themes, components, patterns, and great services like the Theme Builder.</p>
           </div>
           <wa-button class="wa-dark" size="small" href="/purchase">
-            <wa-icon slot="start" name="rocket-launch"></wa-icon>
+            <wa-mpc-icon slot="start" name="rocket-launch"></wa-mpc-icon>
             Purchase Pro
           </wa-button>
         {% endif %}
@@ -257,10 +257,10 @@ layout: page
     <div class="wa-stack">
       <div class="wa-split">
         <div class="wa-cluster icon-heading">
-          <wa-icon name="pen-ruler" class="brand-orange"></wa-icon>
+          <wa-mpc-icon name="pen-ruler" class="brand-orange"></wa-mpc-icon>
           <h3>Get started</h3>
         </div>
-        <wa-icon name="arrow-right"></wa-icon>
+        <wa-mpc-icon name="arrow-right"></wa-mpc-icon>
       </div>
       <p>Check out our installation guide to start building with Web Awesome.</p>
     </div>
@@ -272,28 +272,28 @@ layout: page
     <div class="grid">
       <div class="wa-stack">
         <div class="wa-cluster icon-heading">
-          <wa-icon name="code" class="brand-orange"></wa-icon>
+          <wa-mpc-icon name="code" class="brand-orange"></wa-mpc-icon>
           <h3>Entirely native</h3>
         </div>
         <p>Built on web standards to last for years to come. No excess tooling. No third-party bloat.</p>
       </div>
       <div class="wa-stack">
         <div class="wa-cluster icon-heading">
-          <wa-icon name="palette" class="brand-orange"></wa-icon>
+          <wa-mpc-icon name="palette" class="brand-orange"></wa-mpc-icon>
           <h3>Fully customizable</h3>
         </div>
         <p>Show off your own style with components that consistently adapt to your theme.</p>
       </div>
       <div class="wa-stack">
         <div class="wa-cluster icon-heading">
-          <wa-icon name="wheelchair-move" class="brand-orange"></wa-icon>
+          <wa-mpc-icon name="wheelchair-move" class="brand-orange"></wa-mpc-icon>
           <h3>Accessibility forward</h3>
         </div>
         <p>Build a website that everyone can use. Designed to be inclusive and usable by everyone.</p>
       </div>
       <div class="wa-stack">
         <div class="wa-cluster icon-heading">
-          <wa-icon name="handshake-simple" class="brand-orange"></wa-icon>
+          <wa-mpc-icon name="handshake-simple" class="brand-orange"></wa-mpc-icon>
           <h3>Proudly open source</h3>
         </div>
         <p>Use Web Awesome Free however you like. Always free, always open source.</p>
@@ -312,10 +312,10 @@ layout: page
         <div class="wa-stack">
           <div class="wa-split">
             <div class="wa-cluster icon-heading">
-              <wa-icon family="brands" name="github"></wa-icon>
+              <wa-mpc-icon family="brands" name="github"></wa-mpc-icon>
               <h3>GitHub</h3>
             </div>
-            <wa-icon name="arrow-up-right"></wa-icon>
+            <wa-mpc-icon name="arrow-up-right"></wa-mpc-icon>
           </div>
           <p>Get involved by opening issues, contributing to discussions, or creating PRs.</p>
         </div>
@@ -324,10 +324,10 @@ layout: page
         <div class="wa-stack">
           <div class="wa-split">
             <div class="wa-cluster icon-heading">
-              <wa-icon family="brands" name="discord"></wa-icon>
+              <wa-mpc-icon family="brands" name="discord"></wa-mpc-icon>
               <h3>Discord</h3>
             </div>
-            <wa-icon name="arrow-up-right"></wa-icon>
+            <wa-mpc-icon name="arrow-up-right"></wa-mpc-icon>
           </div>
           <p>Share your work, ask questions, and explore ideas with other Web Awesome builders.</p>
         </div>
@@ -335,13 +335,13 @@ layout: page
       <wa-button href="mailto:hello@webawesome.com" appearance="filled" class="tile">
         <div class="wa-split">
           <div class="wa-cluster icon-heading">
-            <wa-icon name="envelope-open"></wa-icon>
+            <wa-mpc-icon name="envelope-open"></wa-mpc-icon>
             <h3 class="wa-cluster wa-gap-xs">
               <span>hello@webawesome.com</span>
-              <wa-icon name="hand-wave" variant="regular"></wa-icon>
+              <wa-mpc-icon name="hand-wave" variant="regular"></wa-mpc-icon>
             </h3>
           </div>
-          <wa-icon name="arrow-up-right"></wa-icon>
+          <wa-mpc-icon name="arrow-up-right"></wa-mpc-icon>
         </div>
       </wa-button>
     </div>
@@ -351,44 +351,44 @@ layout: page
 
   <div class="wa-stack wa-gap-xl">
     <h2 class="wa-cluster brand-font">
-      <wa-icon name="hashtag" style="color: var(--wa-brand-orange);"></wa-icon>
+      <wa-mpc-icon name="hashtag" style="color: var(--wa-brand-orange);"></wa-mpc-icon>
       <span>Stay in the know</span>
     </h2>
     <div class="wa-grid" style="--min-column-size: 30ch;">
       <wa-button href="https://bsky.app/profile/webawesome.com" rel="noopener noreferrer" target="_blank" appearance="filled" class="tile">
         <div class="wa-split">
           <div class="wa-cluster icon-heading">
-            <wa-icon family="brands" name="bluesky"></wa-icon>
+            <wa-mpc-icon family="brands" name="bluesky"></wa-mpc-icon>
             <h3>Bluesky</h3>
           </div>
-          <wa-icon name="arrow-up-right"></wa-icon>
+          <wa-mpc-icon name="arrow-up-right"></wa-mpc-icon>
         </div>
       </wa-button>
       <wa-button href="https://mastodon.social/@webawesome" rel="noopener noreferrer" target="_blank" appearance="filled" class="tile">
         <div class="wa-split">
           <div class="wa-cluster icon-heading">
-            <wa-icon family="brands" name="mastodon"></wa-icon>
+            <wa-mpc-icon family="brands" name="mastodon"></wa-mpc-icon>
             <h3>Mastodon</h3>
           </div>
-          <wa-icon name="arrow-up-right"></wa-icon>
+          <wa-mpc-icon name="arrow-up-right"></wa-mpc-icon>
         </div>
       </wa-button>
       <wa-button href="https://x.com/webawesomer" rel="noopener noreferrer" target="_blank" appearance="filled" class="tile">
         <div class="wa-split">
           <div class="wa-cluster icon-heading">
-            <wa-icon family="brands" name="x-twitter"></wa-icon>
+            <wa-mpc-icon family="brands" name="x-twitter"></wa-mpc-icon>
             <h3>Twitter (X)</h3>
           </div>
-          <wa-icon name="arrow-up-right"></wa-icon>
+          <wa-mpc-icon name="arrow-up-right"></wa-mpc-icon>
         </div>
       </wa-button>
       <wa-button href="https://www.threads.com/@web.awesome" rel="noopener noreferrer" target="_blank" appearance="filled" class="tile">
         <div class="wa-split">
           <div class="wa-cluster icon-heading">
-            <wa-icon family="brands" name="threads"></wa-icon>
+            <wa-mpc-icon family="brands" name="threads"></wa-mpc-icon>
             <h3>Threads</h3>
           </div>
-          <wa-icon name="arrow-up-right"></wa-icon>
+          <wa-mpc-icon name="arrow-up-right"></wa-mpc-icon>
         </div>
       </wa-button>
     </div>

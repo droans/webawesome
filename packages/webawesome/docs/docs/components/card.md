@@ -56,7 +56,7 @@ If using SSR, you need to also use the `with-header` attribute to add a header t
   <h3 slot="header">Header Title</h3>
   This card has a header. You can put all sorts of things in it!
   <wa-button appearance="plain" slot="header-actions">
-    <wa-icon name="gear" variant="solid" label="Settings"></wa-icon>
+    <wa-mpc-icon name="gear" variant="solid" label="Settings"></wa-mpc-icon>
   </wa-button>
 </wa-card>
 
@@ -169,7 +169,7 @@ The `actions` slot is only available for the horizontal orientation
     />
     This card has a horizontal orientation with media, body, and actions arranged side-by-side.
     <wa-button slot="actions" variant="neutral" appearance="plain"
-      ><wa-icon name="ellipsis" label="actions"></wa-icon
+      ><wa-mpc-icon name="ellipsis" label="actions"></wa-mpc-icon
     ></wa-button>
   </wa-card>
 </div>

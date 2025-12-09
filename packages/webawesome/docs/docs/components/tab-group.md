@@ -102,7 +102,7 @@ You can make a tab closable by adding a close button next to the tab and inside 
   <wa-tab panel="general">General</wa-tab>
   <wa-tab panel="closable">Closable</wa-tab>
   <wa-button slot="nav" tabindex="-1" appearance="plain" size="small">
-    <wa-icon name="xmark" label="Close the closable tab"></wa-icon>
+    <wa-mpc-icon name="xmark" label="Close the closable tab"></wa-mpc-icon>
   </wa-button>
   <wa-tab panel="closable-2">Advanced</wa-tab>
 

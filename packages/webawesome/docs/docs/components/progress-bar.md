@@ -37,18 +37,18 @@ Use the default slot to show a value.
 
   <div>
     <wa-button pill appearance="filled">
-      <wa-icon name="minus" label="Decrease"></wa-icon>
+      <wa-mpc-icon name="minus" label="Decrease"></wa-mpc-icon>
     </wa-button>
     <wa-button pill appearance="filled">
-      <wa-icon name="plus" label="Increase"></wa-icon>
+      <wa-mpc-icon name="plus" label="Increase"></wa-mpc-icon>
     </wa-button>
   </div>
 </div>
 
 <script>
   const progressBar = document.querySelector('#progress-bar-demo');
-  const subtractButton = document.querySelector('wa-button:has(wa-icon[name="minus"])');
-  const addButton = document.querySelector('wa-button:has(wa-icon[name="plus"])');
+  const subtractButton = document.querySelector('wa-button:has(wa-mpc-icon[name="minus"])');
+  const addButton = document.querySelector('wa-button:has(wa-mpc-icon[name="plus"])');
 
   addButton.addEventListener('click', () => {
     const value = Math.min(100, progressBar.value + 10);

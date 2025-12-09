@@ -198,7 +198,7 @@ The header shows a functional close button by default. You can use the `header-a
 ```html {.example}
 <wa-drawer label="Drawer" class="drawer-header-actions">
   <wa-button class="new-window" slot="header-actions" appearance="plain">
-    <wa-icon name="arrow-up-right-from-square" variant="solid" label="Open in new window"></wa-icon>
+    <wa-mpc-icon name="arrow-up-right-from-square" variant="solid" label="Open in new window"></wa-mpc-icon>
   </wa-button>
   Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   <wa-button slot="footer" variant="brand" data-drawer="close">Close</wa-button>

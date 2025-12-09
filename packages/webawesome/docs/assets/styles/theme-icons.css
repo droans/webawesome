@@ -197,7 +197,7 @@ wa-card:has(
   place-items: center;
   place-content: center;
 
-  & wa-icon {
+  & wa-mpc-icon {
     font-size: 1.25em;
   }
 }

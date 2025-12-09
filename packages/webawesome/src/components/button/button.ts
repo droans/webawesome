@@ -21,7 +21,7 @@ import styles from './button.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  * @dependency wa-spinner
  *
  * @event blur - Emitted when the button loses focus.
@@ -29,14 +29,14 @@ import styles from './button.css';
  * @event wa-invalid - Emitted when the form control has been checked for validity and its constraints aren't satisfied.
  *
  * @slot - The button's label.
- * @slot start - An element, such as `<wa-icon>`, placed before the label.
- * @slot end - An element, such as `<wa-icon>`, placed after the label.
+ * @slot start - An element, such as `<wa-mpc-icon>`, placed before the label.
+ * @slot end - An element, such as `<wa-mpc-icon>`, placed after the label.
  *
  * @csspart base - The component's base wrapper.
  * @csspart start - The container that wraps the `start` slot.
  * @csspart label - The button's label.
  * @csspart end - The container that wraps the `end` slot.
- * @csspart caret - The button's caret icon, a `<wa-icon>` element.
+ * @csspart caret - The button's caret icon, a `<wa-mpc-icon>` element.
  * @csspart spinner - The spinner that shows when the button is in the loading state.
  */
 @customElement('wa-button')
@@ -185,7 +185,7 @@ export default class WaButton extends WebAwesomeFormAssociatedElement {
       if (node.nodeType === Node.ELEMENT_NODE) {
         const element = node as HTMLElement;
 
-        if (element.localName === 'wa-icon') {
+        if (element.localName === 'wa-mpc-icon') {
           hasIcon = true;
           if (!hasIconLabel) hasIconLabel = (element as WaIcon).label !== undefined;
         } else {
@@ -206,7 +206,7 @@ export default class WaButton extends WebAwesomeFormAssociatedElement {
 
     if (this.isIconButton && !hasIconLabel) {
       console.warn(
-        'Icon buttons must have a label for screen readers. Add <wa-icon label="..."> to remove this warning.',
+        'Icon buttons must have a label for screen readers. Add <wa-mpc-icon label="..."> to remove this warning.',
         this,
       );
     }
@@ -287,7 +287,13 @@ export default class WaButton extends WebAwesomeFormAssociatedElement {
         ${
           this.withCaret
             ? html`
-                <wa-icon part="caret" class="caret" library="system" name="chevron-down" variant="solid"></wa-icon>
+                <wa-mpc-icon
+                  part="caret"
+                  class="caret"
+                  library="system"
+                  name="chevron-down"
+                  variant="solid"
+                ></wa-mpc-icon>
               `
             : ''
         }

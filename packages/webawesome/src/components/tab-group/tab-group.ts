@@ -407,12 +407,12 @@ export default class WaTabGroup extends WebAwesomeElement {
                   appearance="plain"
                   @click=${this.handleScrollToStart}
                 >
-                  <wa-icon
+                  <wa-mpc-icon
                     name=${isRtl ? 'chevron-right' : 'chevron-left'}
                     library="system"
                     variant="solid"
                     label=${this.localize.term('scrollToStart')}
-                  ></wa-icon>
+                  ></wa-mpc-icon>
                 </wa-button>
               `
             : ''}
@@ -433,12 +433,12 @@ export default class WaTabGroup extends WebAwesomeElement {
                   appearance="plain"
                   @click=${this.handleScrollToEnd}
                 >
-                  <wa-icon
+                  <wa-mpc-icon
                     name=${isRtl ? 'chevron-left' : 'chevron-right'}
                     library="system"
                     variant="solid"
                     label=${this.localize.term('scrollToEnd')}
-                  ></wa-icon>
+                  ></wa-mpc-icon>
                 </wa-button>
               `
             : ''}

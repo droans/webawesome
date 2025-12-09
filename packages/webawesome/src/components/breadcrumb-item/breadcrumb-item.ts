@@ -12,8 +12,8 @@ import styles from './breadcrumb-item.css';
  * @since 2.0
  *
  * @slot - The breadcrumb item's label.
- * @slot start - An element, such as `<wa-icon>`, placed before the label.
- * @slot end - An element, such as `<wa-icon>`, placed after the label.
+ * @slot start - An element, such as `<wa-mpc-icon>`, placed before the label.
+ * @slot end - An element, such as `<wa-mpc-icon>`, placed after the label.
  * @slot separator - The separator to use for the breadcrumb item. This will only change the separator for this item. If
  * you want to change it for all items in the group, set the separator on `<wa-breadcrumb>` instead.
  *

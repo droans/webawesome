@@ -15,7 +15,7 @@ import styles from './comparison.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @slot before - The before content, often an `<img>` or `<svg>` element.
  * @slot after - The after content, often an `<img>` or `<svg>` element.
@@ -138,7 +138,7 @@ export default class WaComparison extends WebAwesomeElement {
           tabindex="0"
         >
           <slot name="handle">
-            <wa-icon library="system" name="grip-vertical" variant="solid"></wa-icon>
+            <wa-mpc-icon library="system" name="grip-vertical" variant="solid"></wa-mpc-icon>
           </slot>
         </div>
       </div>

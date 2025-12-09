@@ -8,7 +8,7 @@ category: Imagery
 Web Awesome comes bundled with over 2,000 free icons courtesy of [Font Awesome](https://fontawesome.com/). These icons are part of the `default` icon library. Font Awesome Pro users can unlock additional icon families. Or, if you prefer, you can register your own [custom icon library](#icon-library).
 
 ```html {.example}
-<wa-icon name="face-awesome" variant="light" label="Awesome" style="font-size: 2em;"></wa-icon>
+<wa-mpc-icon name="face-awesome" variant="light" label="Awesome" style="font-size: 2em;"></wa-mpc-icon>
 ```
 
 :::info
@@ -30,46 +30,46 @@ For supportive icon families, use the `variant` attribute to set the variant.
   <div class="wa-flank" style="--flank-size: 12ch;">
     <span>Classic</span>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon name="eyedropper"></wa-icon>
-      <wa-icon variant="regular" name="grip-vertical"></wa-icon>
-      <wa-icon variant="light" name="play"></wa-icon>
-      <wa-icon variant="thin" name="star"></wa-icon>
+      <wa-mpc-icon name="eyedropper"></wa-mpc-icon>
+      <wa-mpc-icon variant="regular" name="grip-vertical"></wa-mpc-icon>
+      <wa-mpc-icon variant="light" name="play"></wa-mpc-icon>
+      <wa-mpc-icon variant="thin" name="star"></wa-mpc-icon>
     </div>
   </div>
   <div class="wa-flank" style="--flank-size: 12ch;">
     <span>Duotone</span>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="duotone" name="eyedropper"></wa-icon>
-      <wa-icon family="duotone" variant="regular" name="grip-vertical"></wa-icon>
-      <wa-icon family="duotone" variant="light" name="play"></wa-icon>
-      <wa-icon family="duotone" variant="thin" name="star"></wa-icon>
+      <wa-mpc-icon family="duotone" name="eyedropper"></wa-mpc-icon>
+      <wa-mpc-icon family="duotone" variant="regular" name="grip-vertical"></wa-mpc-icon>
+      <wa-mpc-icon family="duotone" variant="light" name="play"></wa-mpc-icon>
+      <wa-mpc-icon family="duotone" variant="thin" name="star"></wa-mpc-icon>
     </div>
   </div>
   <div class="wa-flank" style="--flank-size: 12ch;">
     <span>Sharp</span>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="sharp" name="eyedropper"></wa-icon>
-      <wa-icon family="sharp" variant="regular" name="grip-vertical"></wa-icon>
-      <wa-icon family="sharp" variant="light" name="play"></wa-icon>
-      <wa-icon family="sharp" variant="thin" name="star"></wa-icon>
+      <wa-mpc-icon family="sharp" name="eyedropper"></wa-mpc-icon>
+      <wa-mpc-icon family="sharp" variant="regular" name="grip-vertical"></wa-mpc-icon>
+      <wa-mpc-icon family="sharp" variant="light" name="play"></wa-mpc-icon>
+      <wa-mpc-icon family="sharp" variant="thin" name="star"></wa-mpc-icon>
     </div>
   </div>
   <div class="wa-flank" style="--flank-size: 12ch;">
     <span>Sharp Duotone</span>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="sharp-duotone" name="eyedropper"></wa-icon>
-      <wa-icon family="sharp-duotone" variant="regular" name="grip-vertical"></wa-icon>
-      <wa-icon family="sharp-duotone" variant="light" name="play"></wa-icon>
-      <wa-icon family="sharp-duotone" variant="thin" name="star"></wa-icon>
+      <wa-mpc-icon family="sharp-duotone" name="eyedropper"></wa-mpc-icon>
+      <wa-mpc-icon family="sharp-duotone" variant="regular" name="grip-vertical"></wa-mpc-icon>
+      <wa-mpc-icon family="sharp-duotone" variant="light" name="play"></wa-mpc-icon>
+      <wa-mpc-icon family="sharp-duotone" variant="thin" name="star"></wa-mpc-icon>
     </div>
   </div>
   <div class="wa-flank" style="--flank-size: 12ch;">
     <span>Brands</span>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="brands" name="font-awesome"></wa-icon>
-      <wa-icon family="brands" name="web-awesome"></wa-icon>
-      <wa-icon family="brands" name="github"></wa-icon>
-      <wa-icon family="brands" name="discord"></wa-icon>
+      <wa-mpc-icon family="brands" name="font-awesome"></wa-mpc-icon>
+      <wa-mpc-icon family="brands" name="web-awesome"></wa-mpc-icon>
+      <wa-mpc-icon family="brands" name="github"></wa-mpc-icon>
+      <wa-mpc-icon family="brands" name="discord"></wa-mpc-icon>
     </div>
   </div>
 </div>
@@ -80,7 +80,7 @@ For supportive icon families, use the `variant` attribute to set the variant.
 For non-decorative icons, use the `label` attribute to announce it to assistive devices.
 
 ```html {.example}
-<wa-icon name="star" label="Favorite" style="font-size: 1.5em;"></wa-icon>
+<wa-mpc-icon name="star" label="Favorite" style="font-size: 1.5em;"></wa-mpc-icon>
 ```
 
 ### Sizing
@@ -89,12 +89,12 @@ Icons are sized relative to the current font size. To change their size, set the
 
 ```html {.example}
 <div class="wa-cluster" style="font-size: 44px;">
-  <wa-icon name="bell"></wa-icon>
-  <wa-icon name="heart"></wa-icon>
-  <wa-icon name="image"></wa-icon>
-  <wa-icon name="microphone"></wa-icon>
-  <wa-icon name="search"></wa-icon>
-  <wa-icon name="star"></wa-icon>
+  <wa-mpc-icon name="bell"></wa-mpc-icon>
+  <wa-mpc-icon name="heart"></wa-mpc-icon>
+  <wa-mpc-icon name="image"></wa-mpc-icon>
+  <wa-mpc-icon name="microphone"></wa-mpc-icon>
+  <wa-mpc-icon name="search"></wa-mpc-icon>
+  <wa-mpc-icon name="star"></wa-mpc-icon>
 </div>
 ```
 
@@ -105,39 +105,39 @@ By default, icons have a `1em` height and a fixed `1.25em` width. Use the `auto-
 ```html {.example}
 Without auto-width<br />
 <div style="font-size: 1.5em; color: #193154;">
-  <wa-icon family="solid" name="exclamation" style="background: lightsalmon;"></wa-icon>
-  <wa-icon family="solid" name="circle-check" style="background: lightsalmon;"></wa-icon>
-  <wa-icon family="solid" name="input-numeric" style="background: lightsalmon;"></wa-icon>
-  <wa-icon family="solid" name="ruler-vertical" style="background: lightsalmon;"></wa-icon>
-  <wa-icon family="solid" name="ruler-horizontal" style="background: lightsalmon;"></wa-icon>
-  <wa-icon family="solid" name="airplay" style="background: lightsalmon;"></wa-icon>
+  <wa-mpc-icon family="solid" name="exclamation" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon family="solid" name="circle-check" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon family="solid" name="input-numeric" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon family="solid" name="ruler-vertical" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon family="solid" name="ruler-horizontal" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon family="solid" name="airplay" style="background: lightsalmon;"></wa-mpc-icon>
 </div>
 
 <br />
 
 With auto-width<br />
 <div style="font-size: 1.5em; color: #193154;">
-  <wa-icon auto-width family="solid" name="exclamation" style="background: lightsalmon;"></wa-icon>
-  <wa-icon auto-width family="solid" name="circle-check" style="background: lightsalmon;"></wa-icon>
-  <wa-icon auto-width family="solid" name="input-numeric" style="background: lightsalmon;"></wa-icon>
-  <wa-icon auto-width family="solid" name="ruler-vertical" style="background: lightsalmon;"></wa-icon>
-  <wa-icon auto-width family="solid" name="ruler-horizontal" style="background: lightsalmon;"></wa-icon>
-  <wa-icon auto-width family="solid" name="airplay" style="background: lightsalmon;"></wa-icon>
+  <wa-mpc-icon auto-width family="solid" name="exclamation" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon auto-width family="solid" name="circle-check" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon auto-width family="solid" name="input-numeric" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon auto-width family="solid" name="ruler-vertical" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon auto-width family="solid" name="ruler-horizontal" style="background: lightsalmon;"></wa-mpc-icon>
+  <wa-mpc-icon auto-width family="solid" name="airplay" style="background: lightsalmon;"></wa-mpc-icon>
 </div>
 ```
 
 ### Colors
 
-Icons inherit their color from the current text color. Thus, you can set the `color` property on the `<wa-icon>` element or an ancestor to change the color.
+Icons inherit their color from the current text color. Thus, you can set the `color` property on the `<wa-mpc-icon>` element or an ancestor to change the color.
 
 ```html {.example}
 <div class="wa-cluster" style="font-size: 1.5em;">
-  <wa-icon name="strawberry" style="color: salmon;"></wa-icon>
-  <wa-icon name="crab" style="color: coral;"></wa-icon>
-  <wa-icon name="sun" style="color: gold;"></wa-icon>
-  <wa-icon name="leaf" style="color: mediumseagreen;"></wa-icon>
-  <wa-icon name="cloud-showers-heavy" style="color: steelblue;"></wa-icon>
-  <wa-icon name="cat-space" style="color: mediumpurple;"></wa-icon>
+  <wa-mpc-icon name="strawberry" style="color: salmon;"></wa-mpc-icon>
+  <wa-mpc-icon name="crab" style="color: coral;"></wa-mpc-icon>
+  <wa-mpc-icon name="sun" style="color: gold;"></wa-mpc-icon>
+  <wa-mpc-icon name="leaf" style="color: mediumseagreen;"></wa-mpc-icon>
+  <wa-mpc-icon name="cloud-showers-heavy" style="color: steelblue;"></wa-mpc-icon>
+  <wa-mpc-icon name="cat-space" style="color: mediumpurple;"></wa-mpc-icon>
 </div>
 ```
 
@@ -150,153 +150,153 @@ Note that these custom properties will not inherit and _must be applied directly
 ```html {.example}
 <div class="wa-stack">
   <div class="wa-cluster" style="font-size: 1.5em;">
-    <wa-icon
+    <wa-mpc-icon
       family="duotone"
       name="crow"
       style="--primary-color: dodgerblue; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       name="campfire"
       style="--primary-color: sienna; --secondary-color: red; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       name="birthday-cake"
       style="--primary-color: pink; --secondary-color: palevioletred; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       name="ear"
       style="--primary-color: sandybrown; --secondary-color: bisque; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       name="corn"
       style="--primary-color: mediumseagreen; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       name="cookie-bite"
       style="--primary-color: saddlebrown; --secondary-color: burlywood; --secondary-opacity: 1.0;"
-    ></wa-icon>
+    ></wa-mpc-icon>
   </div>
 
   <div class="wa-cluster" style="font-size: 1.5em;">
-    <wa-icon
+    <wa-mpc-icon
       family="duotone"
       variant="regular"
       name="crow"
       style="--primary-color: dodgerblue; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="regular"
       name="campfire"
       style="--primary-color: sienna; --secondary-color: red; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="regular"
       name="birthday-cake"
       style="--primary-color: pink; --secondary-color: palevioletred; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="regular"
       name="ear"
       style="--primary-color: sandybrown; --secondary-color: bisque; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="regular"
       name="corn"
       style="--primary-color: mediumseagreen; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="regular"
       name="cookie-bite"
       style="--primary-color: saddlebrown; --secondary-color: burlywood; --secondary-opacity: 1.0;"
-    ></wa-icon>
+    ></wa-mpc-icon>
   </div>
 
   <div class="wa-cluster" style="font-size: 1.5em;">
-    <wa-icon
+    <wa-mpc-icon
       family="duotone"
       variant="light"
       name="crow"
       style="--primary-color: dodgerblue; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="light"
       name="campfire"
       style="--primary-color: sienna; --secondary-color: red; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="light"
       name="birthday-cake"
       style="--primary-color: pink; --secondary-color: palevioletred; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="light"
       name="ear"
       style="--primary-color: sandybrown; --secondary-color: bisque; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="light"
       name="corn"
       style="--primary-color: mediumseagreen; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="light"
       name="cookie-bite"
       style="--primary-color: saddlebrown; --secondary-color: burlywood; --secondary-opacity: 1.0;"
-    ></wa-icon>
+    ></wa-mpc-icon>
   </div>
 
   <div class="wa-cluster" style="font-size: 1.5em;">
-    <wa-icon
+    <wa-mpc-icon
       family="duotone"
       variant="thin"
       name="crow"
       style="--primary-color: dodgerblue; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="thin"
       name="campfire"
       style="--primary-color: sienna; --secondary-color: red; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="thin"
       name="birthday-cake"
       style="--primary-color: pink; --secondary-color: palevioletred; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="thin"
       name="ear"
       style="--primary-color: sandybrown; --secondary-color: bisque; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="thin"
       name="corn"
       style="--primary-color: mediumseagreen; --secondary-color: gold; --secondary-opacity: 1.0;"
-    ></wa-icon>
-    <wa-icon
+    ></wa-mpc-icon>
+    <wa-mpc-icon
       family="duotone"
       variant="thin"
       name="cookie-bite"
       style="--primary-color: saddlebrown; --secondary-color: burlywood; --secondary-opacity: 1.0;"
-    ></wa-icon>
+    ></wa-mpc-icon>
   </div>
 </div>
 ```
@@ -312,20 +312,20 @@ For duotone icons, you can swap the primary and secondary opacity values using t
 ```html {.example}
 Normal duotone<br />
 <div class="wa-cluster" style="font-size: 1.5em;">
-  <wa-icon family="duotone" name="home"></wa-icon>
-  <wa-icon family="duotone" name="user"></wa-icon>
-  <wa-icon family="duotone" name="envelope"></wa-icon>
-  <wa-icon family="duotone" name="calendar"></wa-icon>
+  <wa-mpc-icon family="duotone" name="home"></wa-mpc-icon>
+  <wa-mpc-icon family="duotone" name="user"></wa-mpc-icon>
+  <wa-mpc-icon family="duotone" name="envelope"></wa-mpc-icon>
+  <wa-mpc-icon family="duotone" name="calendar"></wa-mpc-icon>
 </div>
 
 <br />
 
 Swapped duotone<br />
 <div class="wa-cluster" style="font-size: 1.5em;">
-  <wa-icon family="duotone" name="home" swap-opacity></wa-icon>
-  <wa-icon family="duotone" name="user" swap-opacity></wa-icon>
-  <wa-icon family="duotone" name="envelope" swap-opacity></wa-icon>
-  <wa-icon family="duotone" name="calendar" swap-opacity></wa-icon>
+  <wa-mpc-icon family="duotone" name="home" swap-opacity></wa-mpc-icon>
+  <wa-mpc-icon family="duotone" name="user" swap-opacity></wa-mpc-icon>
+  <wa-mpc-icon family="duotone" name="envelope" swap-opacity></wa-mpc-icon>
+  <wa-mpc-icon family="duotone" name="calendar" swap-opacity></wa-mpc-icon>
 </div>
 ```
 
@@ -338,68 +338,68 @@ If you're a [Font Awesome Pro+ customer](https://fontawesome.com/), you have acc
   <div class="wa-flank" style="--flank-size: 10ch;">
     <a href="https://fontawesome.com/icons/packs/notdog" target="_blank">Notdog</a>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="notdog" variant="solid" name="house"></wa-icon>
-      <wa-icon
+      <wa-mpc-icon family="notdog" variant="solid" name="house"></wa-mpc-icon>
+      <wa-mpc-icon
         family="notdog"
         variant="duo-solid"
         name="house"
         style="--secondary-color: skyblue; --secondary-opacity: 0.8;"
-      ></wa-icon>
+      ></wa-mpc-icon>
     </div>
   </div>
 
   <div class="wa-flank" style="--flank-size: 10ch;">
     <a href="https://fontawesome.com/icons/packs/chisel" target="_blank">Chisel</a>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="chisel" variant="regular" name="house"></wa-icon>
+      <wa-mpc-icon family="chisel" variant="regular" name="house"></wa-mpc-icon>
     </div>
   </div>
 
   <div class="wa-flank" style="--flank-size: 10ch;">
     <a href="https://fontawesome.com/icons/packs/etch" target="_blank">Etch</a>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="etch" variant="solid" name="house"></wa-icon>
+      <wa-mpc-icon family="etch" variant="solid" name="house"></wa-mpc-icon>
     </div>
   </div>
 
   <div class="wa-flank" style="--flank-size: 10ch;">
     <a href="https://fontawesome.com/icons/packs/jelly" target="_blank">Jelly</a>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="jelly" variant="regular" name="house"></wa-icon>
-      <wa-icon
+      <wa-mpc-icon family="jelly" variant="regular" name="house"></wa-mpc-icon>
+      <wa-mpc-icon
         family="jelly"
         variant="duo-regular"
         name="house"
         style="--secondary-color: skyblue; --secondary-opacity: 0.8;"
-      ></wa-icon>
-      <wa-icon family="jelly" variant="fill-regular" name="house"></wa-icon>
+      ></wa-mpc-icon>
+      <wa-mpc-icon family="jelly" variant="fill-regular" name="house"></wa-mpc-icon>
     </div>
   </div>
 
   <div class="wa-flank" style="--flank-size: 10ch;">
     <a href="https://fontawesome.com/icons/packs/slab" target="_blank">Slab</a>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon family="slab" variant="regular" name="house"></wa-icon>
-      <wa-icon family="slab" variant="press-regular" name="house"></wa-icon>
+      <wa-mpc-icon family="slab" variant="regular" name="house"></wa-mpc-icon>
+      <wa-mpc-icon family="slab" variant="press-regular" name="house"></wa-mpc-icon>
     </div>
   </div>
 
   <div class="wa-flank" style="--flank-size: 10ch;">
     <a href="https://fontawesome.com/icons/packs/thumbprint" target="_blank">Thumbprint</a>
     <div class="wa-cluster" style="font-size: 1.5em;">
-      <wa-icon
+      <wa-mpc-icon
         family="thumbprint"
         variant="light"
         name="house"
         style="--secondary-color: skyblue; --secondary-opacity: 0.8;"
-      ></wa-icon>
+      ></wa-mpc-icon>
     </div>
   </div>
 
   <div class="wa-flank" style="--flank-size: 10ch;">
     <a href="https://fontawesome.com/icons/packs/whiteboard" target="_blank">Whiteboard</a>
     <div class="wa-cluster" style="font-size: 32px;">
-      <wa-icon family="whiteboard" variant="semibold" name="house"></wa-icon>
+      <wa-mpc-icon family="whiteboard" variant="semibold" name="house"></wa-mpc-icon>
     </div>
   </div>
 </div>
@@ -414,12 +414,12 @@ Pro+ icons can be unlocked by [providing a valid Font Awesome kit code](/docs/#u
 Custom icons can be loaded individually with the `src` attribute. Only SVGs on a local or CORS-enabled endpoint are supported. If you're using more than one custom icon, it might make sense to register a [custom icon library](#icon-libraries).
 
 ```html {.example}
-<wa-icon src="https://shoelace.style/assets/images/shoe.svg" style="font-size: 4rem;"></wa-icon>
+<wa-mpc-icon src="https://shoelace.style/assets/images/shoe.svg" style="font-size: 4rem;"></wa-mpc-icon>
 ```
 
 ## Icon Libraries
 
-You can register additional icons to use with the `<wa-icon>` component through icon libraries. Icon files can exist locally or on a CORS-enabled endpoint (e.g. a CDN). There is no limit to how many icon libraries you can register and there is no cost associated with registering them, as individual icons are only requested when they're used.
+You can register additional icons to use with the `<wa-mpc-icon>` component through icon libraries. Icon files can exist locally or on a CORS-enabled endpoint (e.g. a CDN). There is no limit to how many icon libraries you can register and there is no cost associated with registering them, as individual icons are only requested when they're used.
 
 Web Awesome ships with two built-in icon libraries, `default` and `system`. The [default icon library](#customizing-the-default-library) is provided courtesy of [Font Awesome](https://fontawesome.com/). The [system icon library](#customizing-the-system-library) contains only a small subset of icons that are used internally by Web Awesome components.
 
@@ -440,11 +440,11 @@ Here's an example that registers an icon library located in the `/assets/icons` 
 </script>
 ```
 
-To display an icon, set the `library` and `name` attributes of an `<wa-icon>` element.
+To display an icon, set the `library` and `name` attributes of an `<wa-mpc-icon>` element.
 
 ```html
 <!-- This will show the icon located at /assets/icons/smile.svg -->
-<wa-icon library="my-icons" name="smile"></wa-icon>
+<wa-mpc-icon library="my-icons" name="smile"></wa-mpc-icon>
 ```
 
 If an icon is used before registration occurs, it will be empty initially but shown when registered.
@@ -470,19 +470,19 @@ Icons in this library are licensed under the [MIT License](https://github.com/tw
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="bootstrap" name="backpack"></wa-icon>
-  <wa-icon library="bootstrap" name="cup-hot"></wa-icon>
-  <wa-icon library="bootstrap" name="envelope-heart"></wa-icon>
-  <wa-icon library="bootstrap" name="inboxes"></wa-icon>
-  <wa-icon library="bootstrap" name="lamp"></wa-icon>
-  <wa-icon library="bootstrap" name="piggy-bank"></wa-icon>
+  <wa-mpc-icon library="bootstrap" name="backpack"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" name="cup-hot"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" name="envelope-heart"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" name="inboxes"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" name="lamp"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" name="piggy-bank"></wa-mpc-icon>
   <br />
-  <wa-icon library="bootstrap" family="filled" name="backpack"></wa-icon>
-  <wa-icon library="bootstrap" family="filled" name="cup-hot"></wa-icon>
-  <wa-icon library="bootstrap" family="filled" name="envelope-heart"></wa-icon>
-  <wa-icon library="bootstrap" family="filled" name="inboxes"></wa-icon>
-  <wa-icon library="bootstrap" family="filled" name="lamp"></wa-icon>
-  <wa-icon library="bootstrap" family="filled" name="piggy-bank"></wa-icon>
+  <wa-mpc-icon library="bootstrap" family="filled" name="backpack"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" family="filled" name="cup-hot"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" family="filled" name="envelope-heart"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" family="filled" name="inboxes"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" family="filled" name="lamp"></wa-mpc-icon>
+  <wa-mpc-icon library="bootstrap" family="filled" name="piggy-bank"></wa-mpc-icon>
 </div>
 ```
 
@@ -508,26 +508,26 @@ Icons in this library are licensed under the [Creative Commons 4.0 License](http
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="boxicons" name="bx-bot"></wa-icon>
-  <wa-icon library="boxicons" name="bx-cookie"></wa-icon>
-  <wa-icon library="boxicons" name="bx-joystick"></wa-icon>
-  <wa-icon library="boxicons" name="bx-save"></wa-icon>
-  <wa-icon library="boxicons" name="bx-server"></wa-icon>
-  <wa-icon library="boxicons" name="bx-wine"></wa-icon>
+  <wa-mpc-icon library="boxicons" name="bx-bot"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bx-cookie"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bx-joystick"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bx-save"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bx-server"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bx-wine"></wa-mpc-icon>
   <br />
-  <wa-icon library="boxicons" name="bxs-bot"></wa-icon>
-  <wa-icon library="boxicons" name="bxs-cookie"></wa-icon>
-  <wa-icon library="boxicons" name="bxs-joystick"></wa-icon>
-  <wa-icon library="boxicons" name="bxs-save"></wa-icon>
-  <wa-icon library="boxicons" name="bxs-server"></wa-icon>
-  <wa-icon library="boxicons" name="bxs-wine"></wa-icon>
+  <wa-mpc-icon library="boxicons" name="bxs-bot"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxs-cookie"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxs-joystick"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxs-save"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxs-server"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxs-wine"></wa-mpc-icon>
   <br />
-  <wa-icon library="boxicons" name="bxl-apple"></wa-icon>
-  <wa-icon library="boxicons" name="bxl-chrome"></wa-icon>
-  <wa-icon library="boxicons" name="bxl-edge"></wa-icon>
-  <wa-icon library="boxicons" name="bxl-firefox"></wa-icon>
-  <wa-icon library="boxicons" name="bxl-opera"></wa-icon>
-  <wa-icon library="boxicons" name="bxl-microsoft"></wa-icon>
+  <wa-mpc-icon library="boxicons" name="bxl-apple"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxl-chrome"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxl-edge"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxl-firefox"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxl-opera"></wa-mpc-icon>
+  <wa-mpc-icon library="boxicons" name="bxl-microsoft"></wa-mpc-icon>
 </div>
 ```
 
@@ -552,12 +552,12 @@ Icons in this library are licensed under the [MIT License](https://github.com/lu
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="lucide" name="feather"></wa-icon>
-  <wa-icon library="lucide" name="pie-chart"></wa-icon>
-  <wa-icon library="lucide" name="settings"></wa-icon>
-  <wa-icon library="lucide" name="map-pin"></wa-icon>
-  <wa-icon library="lucide" name="printer"></wa-icon>
-  <wa-icon library="lucide" name="shopping-cart"></wa-icon>
+  <wa-mpc-icon library="lucide" name="feather"></wa-mpc-icon>
+  <wa-mpc-icon library="lucide" name="pie-chart"></wa-mpc-icon>
+  <wa-mpc-icon library="lucide" name="settings"></wa-mpc-icon>
+  <wa-mpc-icon library="lucide" name="map-pin"></wa-mpc-icon>
+  <wa-mpc-icon library="lucide" name="printer"></wa-mpc-icon>
+  <wa-mpc-icon library="lucide" name="shopping-cart"></wa-mpc-icon>
 </div>
 ```
 
@@ -582,12 +582,12 @@ Icons in this library are licensed under the [MIT License](https://github.com/ta
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="heroicons" name="chat-bubble-left"></wa-icon>
-  <wa-icon library="heroicons" name="cloud"></wa-icon>
-  <wa-icon library="heroicons" name="cog"></wa-icon>
-  <wa-icon library="heroicons" name="document-text"></wa-icon>
-  <wa-icon library="heroicons" name="gift"></wa-icon>
-  <wa-icon library="heroicons" name="speaker-wave"></wa-icon>
+  <wa-mpc-icon library="heroicons" name="chat-bubble-left"></wa-mpc-icon>
+  <wa-mpc-icon library="heroicons" name="cloud"></wa-mpc-icon>
+  <wa-mpc-icon library="heroicons" name="cog"></wa-mpc-icon>
+  <wa-mpc-icon library="heroicons" name="document-text"></wa-mpc-icon>
+  <wa-mpc-icon library="heroicons" name="gift"></wa-mpc-icon>
+  <wa-mpc-icon library="heroicons" name="speaker-wave"></wa-mpc-icon>
 </div>
 ```
 
@@ -614,12 +614,12 @@ Icons in this library are licensed under the [MIT License](https://github.com/lu
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="iconoir" name="check-circle"></wa-icon>
-  <wa-icon library="iconoir" name="drawer"></wa-icon>
-  <wa-icon library="iconoir" name="keyframes"></wa-icon>
-  <wa-icon library="iconoir" name="headset-help"></wa-icon>
-  <wa-icon library="iconoir" name="color-picker"></wa-icon>
-  <wa-icon library="iconoir" name="wifi"></wa-icon>
+  <wa-mpc-icon library="iconoir" name="check-circle"></wa-mpc-icon>
+  <wa-mpc-icon library="iconoir" name="drawer"></wa-mpc-icon>
+  <wa-mpc-icon library="iconoir" name="keyframes"></wa-mpc-icon>
+  <wa-mpc-icon library="iconoir" name="headset-help"></wa-mpc-icon>
+  <wa-mpc-icon library="iconoir" name="color-picker"></wa-mpc-icon>
+  <wa-mpc-icon library="iconoir" name="wifi"></wa-mpc-icon>
 </div>
 ```
 
@@ -645,26 +645,26 @@ Icons in this library are licensed under the [MIT License](https://github.com/io
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="ionicons" name="alarm"></wa-icon>
-  <wa-icon library="ionicons" name="american-football"></wa-icon>
-  <wa-icon library="ionicons" name="bug"></wa-icon>
-  <wa-icon library="ionicons" name="chatbubble"></wa-icon>
-  <wa-icon library="ionicons" name="settings"></wa-icon>
-  <wa-icon library="ionicons" name="warning"></wa-icon>
+  <wa-mpc-icon library="ionicons" name="alarm"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="american-football"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="bug"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="chatbubble"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="settings"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="warning"></wa-mpc-icon>
   <br />
-  <wa-icon library="ionicons" name="alarm-outline"></wa-icon>
-  <wa-icon library="ionicons" name="american-football-outline"></wa-icon>
-  <wa-icon library="ionicons" name="bug-outline"></wa-icon>
-  <wa-icon library="ionicons" name="chatbubble-outline"></wa-icon>
-  <wa-icon library="ionicons" name="settings-outline"></wa-icon>
-  <wa-icon library="ionicons" name="warning-outline"></wa-icon>
+  <wa-mpc-icon library="ionicons" name="alarm-outline"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="american-football-outline"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="bug-outline"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="chatbubble-outline"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="settings-outline"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="warning-outline"></wa-mpc-icon>
   <br />
-  <wa-icon library="ionicons" name="alarm-sharp"></wa-icon>
-  <wa-icon library="ionicons" name="american-football-sharp"></wa-icon>
-  <wa-icon library="ionicons" name="bug-sharp"></wa-icon>
-  <wa-icon library="ionicons" name="chatbubble-sharp"></wa-icon>
-  <wa-icon library="ionicons" name="settings-sharp"></wa-icon>
-  <wa-icon library="ionicons" name="warning-sharp"></wa-icon>
+  <wa-mpc-icon library="ionicons" name="alarm-sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="american-football-sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="bug-sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="chatbubble-sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="settings-sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="ionicons" name="warning-sharp"></wa-mpc-icon>
 </div>
 ```
 
@@ -685,19 +685,19 @@ Icons in this library are licensed under the [MIT License](https://github.com/mi
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="jam" name="calendar"></wa-icon>
-  <wa-icon library="jam" name="camera"></wa-icon>
-  <wa-icon library="jam" name="filter"></wa-icon>
-  <wa-icon library="jam" name="leaf"></wa-icon>
-  <wa-icon library="jam" name="picture"></wa-icon>
-  <wa-icon library="jam" name="set-square"></wa-icon>
+  <wa-mpc-icon library="jam" name="calendar"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="camera"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="filter"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="leaf"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="picture"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="set-square"></wa-mpc-icon>
   <br />
-  <wa-icon library="jam" name="calendar-f"></wa-icon>
-  <wa-icon library="jam" name="camera-f"></wa-icon>
-  <wa-icon library="jam" name="filter-f"></wa-icon>
-  <wa-icon library="jam" name="leaf-f"></wa-icon>
-  <wa-icon library="jam" name="picture-f"></wa-icon>
-  <wa-icon library="jam" name="set-square-f"></wa-icon>
+  <wa-mpc-icon library="jam" name="calendar-f"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="camera-f"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="filter-f"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="leaf-f"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="picture-f"></wa-mpc-icon>
+  <wa-mpc-icon library="jam" name="set-square-f"></wa-mpc-icon>
 </div>
 ```
 
@@ -721,26 +721,26 @@ Icons in this library are licensed under the [Apache 2.0 License](https://github
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="material" name="notifications"></wa-icon>
-  <wa-icon library="material" name="email"></wa-icon>
-  <wa-icon library="material" name="delete"></wa-icon>
-  <wa-icon library="material" name="volume_up"></wa-icon>
-  <wa-icon library="material" name="settings"></wa-icon>
-  <wa-icon library="material" name="shopping_basket"></wa-icon>
+  <wa-mpc-icon library="material" name="notifications"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="email"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="delete"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="volume_up"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="settings"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="shopping_basket"></wa-mpc-icon>
   <br />
-  <wa-icon library="material" name="notifications_round"></wa-icon>
-  <wa-icon library="material" name="email_round"></wa-icon>
-  <wa-icon library="material" name="delete_round"></wa-icon>
-  <wa-icon library="material" name="volume_up_round"></wa-icon>
-  <wa-icon library="material" name="settings_round"></wa-icon>
-  <wa-icon library="material" name="shopping_basket_round"></wa-icon>
+  <wa-mpc-icon library="material" name="notifications_round"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="email_round"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="delete_round"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="volume_up_round"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="settings_round"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="shopping_basket_round"></wa-mpc-icon>
   <br />
-  <wa-icon library="material" name="notifications_sharp"></wa-icon>
-  <wa-icon library="material" name="email_sharp"></wa-icon>
-  <wa-icon library="material" name="delete_sharp"></wa-icon>
-  <wa-icon library="material" name="volume_up_sharp"></wa-icon>
-  <wa-icon library="material" name="settings_sharp"></wa-icon>
-  <wa-icon library="material" name="shopping_basket_sharp"></wa-icon>
+  <wa-mpc-icon library="material" name="notifications_sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="email_sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="delete_sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="volume_up_sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="settings_sharp"></wa-mpc-icon>
+  <wa-mpc-icon library="material" name="shopping_basket_sharp"></wa-mpc-icon>
 </div>
 ```
 
@@ -765,19 +765,19 @@ Icons in this library are licensed under the [Apache 2.0 License](https://github
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="remixicon" name="business/cloud-line"></wa-icon>
-  <wa-icon library="remixicon" name="design/brush-line"></wa-icon>
-  <wa-icon library="remixicon" name="business/pie-chart-line"></wa-icon>
-  <wa-icon library="remixicon" name="development/bug-line"></wa-icon>
-  <wa-icon library="remixicon" name="media/image-line"></wa-icon>
-  <wa-icon library="remixicon" name="system/alert-line"></wa-icon>
+  <wa-mpc-icon library="remixicon" name="business/cloud-line"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="design/brush-line"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="business/pie-chart-line"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="development/bug-line"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="media/image-line"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="system/alert-line"></wa-mpc-icon>
   <br />
-  <wa-icon library="remixicon" name="business/cloud-fill"></wa-icon>
-  <wa-icon library="remixicon" name="design/brush-fill"></wa-icon>
-  <wa-icon library="remixicon" name="business/pie-chart-fill"></wa-icon>
-  <wa-icon library="remixicon" name="development/bug-fill"></wa-icon>
-  <wa-icon library="remixicon" name="media/image-fill"></wa-icon>
-  <wa-icon library="remixicon" name="system/alert-fill"></wa-icon>
+  <wa-mpc-icon library="remixicon" name="business/cloud-fill"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="design/brush-fill"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="business/pie-chart-fill"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="development/bug-fill"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="media/image-fill"></wa-mpc-icon>
+  <wa-mpc-icon library="remixicon" name="system/alert-fill"></wa-mpc-icon>
 </div>
 ```
 
@@ -801,19 +801,19 @@ Icons in this library are licensed under the [MIT License](https://github.com/ta
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="tabler" name="alert-triangle"></wa-icon>
-  <wa-icon library="tabler" name="arrow-back"></wa-icon>
-  <wa-icon library="tabler" name="at"></wa-icon>
-  <wa-icon library="tabler" name="ball-baseball"></wa-icon>
-  <wa-icon library="tabler" name="cake"></wa-icon>
-  <wa-icon library="tabler" name="files"></wa-icon>
+  <wa-mpc-icon library="tabler" name="alert-triangle"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="arrow-back"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="at"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="ball-baseball"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="cake"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="files"></wa-mpc-icon>
   <br />
-  <wa-icon library="tabler" name="keyboard"></wa-icon>
-  <wa-icon library="tabler" name="moon"></wa-icon>
-  <wa-icon library="tabler" name="pig"></wa-icon>
-  <wa-icon library="tabler" name="printer"></wa-icon>
-  <wa-icon library="tabler" name="ship"></wa-icon>
-  <wa-icon library="tabler" name="toilet-paper"></wa-icon>
+  <wa-mpc-icon library="tabler" name="keyboard"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="moon"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="pig"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="printer"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="ship"></wa-mpc-icon>
+  <wa-mpc-icon library="tabler" name="toilet-paper"></wa-mpc-icon>
 </div>
 ```
 
@@ -839,25 +839,25 @@ Icons in this library are licensed under the [Apache 2.0 License](https://github
 </script>
 
 <div style="font-size: 24px;">
-  <wa-icon library="unicons" name="clock"></wa-icon>
-  <wa-icon library="unicons" name="graph-bar"></wa-icon>
-  <wa-icon library="unicons" name="padlock"></wa-icon>
-  <wa-icon library="unicons" name="polygon"></wa-icon>
-  <wa-icon library="unicons" name="rocket"></wa-icon>
-  <wa-icon library="unicons" name="star"></wa-icon>
+  <wa-mpc-icon library="unicons" name="clock"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="graph-bar"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="padlock"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="polygon"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="rocket"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="star"></wa-mpc-icon>
   <br />
-  <wa-icon library="unicons" name="clock-s"></wa-icon>
-  <wa-icon library="unicons" name="graph-bar-s"></wa-icon>
-  <wa-icon library="unicons" name="padlock-s"></wa-icon>
-  <wa-icon library="unicons" name="polygon-s"></wa-icon>
-  <wa-icon library="unicons" name="rocket-s"></wa-icon>
-  <wa-icon library="unicons" name="star-s"></wa-icon>
+  <wa-mpc-icon library="unicons" name="clock-s"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="graph-bar-s"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="padlock-s"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="polygon-s"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="rocket-s"></wa-mpc-icon>
+  <wa-mpc-icon library="unicons" name="star-s"></wa-mpc-icon>
 </div>
 ```
 
 ### Customizing the Default Library
 
-The default icon library contains over 2,000 icons courtesy of [Font Awesome](https://fontawesome.com/). These are the icons that display when you use `<wa-icon>` without the `library` attribute. If you prefer to have these icons resolve elsewhere or to a different icon library, register an icon library using the `default` name and a custom resolver.
+The default icon library contains over 2,000 icons courtesy of [Font Awesome](https://fontawesome.com/). These are the icons that display when you use `<wa-mpc-icon>` without the `library` attribute. If you prefer to have these icons resolve elsewhere or to a different icon library, register an icon library using the `default` name and a custom resolver.
 
 For example, this will change the default icon library to use [Bootstrap Icons](https://icons.getbootstrap.com/) loaded from the jsDelivr CDN.
 
@@ -883,7 +883,7 @@ As always, make sure to benchmark these changes. When using HTTP/2, it may in fa
 :::warning
 When using sprite sheets, the `wa-load` and `wa-error` events will not fire.
 
-For security reasons, browsers may apply the same-origin policy on `<use>` elements located in the `<wa-icon>` shadow DOM and may refuse to load a cross-origin URL. There is currently no defined way to set a cross-origin policy for `<use>` elements. For this reason, sprite sheets should only be used if you're self-hosting them.
+For security reasons, browsers may apply the same-origin policy on `<use>` elements located in the `<wa-mpc-icon>` shadow DOM and may refuse to load a cross-origin URL. There is currently no defined way to set a cross-origin policy for `<use>` elements. For this reason, sprite sheets should only be used if you're self-hosting them.
 :::
 
 ```html

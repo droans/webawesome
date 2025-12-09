@@ -24,13 +24,13 @@ import styles from './carousel.css';
  * @since 2.2
  * @status experimental
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @event {{ index: number, slide: WaCarouselItem }} wa-slide-change - Emitted when the active slide changes.
  *
  * @slot - The carousel's main content, one or more `<wa-carousel-item>` elements.
- * @slot next-icon - Optional next icon to use instead of the default. Works best with `<wa-icon>`.
- * @slot previous-icon - Optional previous icon to use instead of the default. Works best with `<wa-icon>`.
+ * @slot next-icon - Optional next icon to use instead of the default. Works best with `<wa-mpc-icon>`.
+ * @slot previous-icon - Optional previous icon to use instead of the default. Works best with `<wa-mpc-icon>`.
  *
  * @csspart base - The carousel's internal wrapper.
  * @csspart scroll-container - The scroll container that wraps the slides.
@@ -605,7 +605,7 @@ export default class WaCarousel extends WebAwesomeElement {
                   @click=${prevEnabled ? () => this.previous() : null}
                 >
                   <slot name="previous-icon">
-                    <wa-icon library="system" name="${isRTL ? 'chevron-right' : 'chevron-left'}"></wa-icon>
+                    <wa-mpc-icon library="system" name="${isRTL ? 'chevron-right' : 'chevron-left'}"></wa-mpc-icon>
                   </slot>
                 </button>
 
@@ -622,7 +622,7 @@ export default class WaCarousel extends WebAwesomeElement {
                   @click=${nextEnabled ? () => this.next() : null}
                 >
                   <slot name="next-icon">
-                    <wa-icon library="system" name="${isRTL ? 'chevron-left' : 'chevron-right'}"></wa-icon>
+                    <wa-mpc-icon library="system" name="${isRTL ? 'chevron-left' : 'chevron-right'}"></wa-mpc-icon>
                   </slot>
                 </button>
               </div>

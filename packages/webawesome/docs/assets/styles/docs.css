@@ -196,7 +196,7 @@ wa-page > header {
     font-weight: var(--wa-font-weight-bold);
   }
 
-  li wa-icon {
+  li wa-mpc-icon {
     color: var(--wa-color-text-quiet);
   }
 }
@@ -213,7 +213,7 @@ wa-page > header {
       color: var(--wa-color-text-normal);
       text-decoration: none;
 
-      wa-icon {
+      wa-mpc-icon {
         font-size: var(--wa-font-size-s);
         font-weight: var(--wa-font-weight-action);
       }
@@ -227,7 +227,7 @@ wa-page > header {
   wa-button.delete {
     margin-inline-start: var(--wa-space-xs);
 
-    &:hover wa-icon {
+    &:hover wa-mpc-icon {
       color: var(--wa-color-danger-on-quiet);
     }
 

@@ -125,7 +125,7 @@ You can provide custom icons by passing a function to the `getSymbol` property.
   await customElements.whenDefined('wa-rating');
   await rating.updateComplete;
 
-  rating.getSymbol = () => '<wa-icon name="heart" variant="solid"></wa-icon>';
+  rating.getSymbol = () => '<wa-mpc-icon name="heart" variant="solid"></wa-mpc-icon>';
 </script>
 ```
 
@@ -144,7 +144,7 @@ You can also use the `getSymbol` property to render different icons based on val
 
   rating.getSymbol = (value, isSelected) => {
     const icons = ['face-angry', 'face-frown', 'face-meh', 'face-smile', 'face-laugh'];
-    return `<wa-icon name="${icons[value - 1]}"></wa-icon>`;
+    return `<wa-mpc-icon name="${icons[value - 1]}"></wa-mpc-icon>`;
   };
 </script>
 ```

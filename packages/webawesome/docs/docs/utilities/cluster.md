@@ -50,7 +50,7 @@ Clusters are great for inline lists and aligning items of varying sizes.
 
 ```html {.example}
 <div class="wa-cluster">
-  <wa-icon name="web-awesome"></wa-icon>
+  <wa-mpc-icon name="web-awesome"></wa-mpc-icon>
   <a href="#">Components</a>
   <a href="#">Layout</a>
   <a href="#">Patterns</a>
@@ -68,9 +68,9 @@ Clusters are great for inline lists and aligning items of varying sizes.
   </div>
   <div class="wa-cluster wa-gap-xs">
     <div class="wa-cluster wa-gap-3xs">
-      <wa-icon name="dollar" style="color: var(--wa-color-green-60);"></wa-icon>
-      <wa-icon name="dollar" style="color: var(--wa-color-green-60);"></wa-icon>
-      <wa-icon name="dollar" style="color: var(--wa-color-green-60);"></wa-icon>
+      <wa-mpc-icon name="dollar" style="color: var(--wa-color-green-60);"></wa-mpc-icon>
+      <wa-mpc-icon name="dollar" style="color: var(--wa-color-green-60);"></wa-mpc-icon>
+      <wa-mpc-icon name="dollar" style="color: var(--wa-color-green-60);"></wa-mpc-icon>
     </div>
     <span class="wa-caption-s">&bull;</span>
     <wa-tag size="small">Comfort Food</wa-tag>

@@ -18,11 +18,11 @@ Web Awesome uses [themes](/docs/themes) to apply a cohesive look and feel across
     {%- else -%}
       head over to <a href="/teams">your teams</a> and open up the project you'd like to use.&nbsp;
     {%- endif -%}
-    In your project's <wa-icon name="gear" variant="regular"></wa-icon> <strong>Settings</strong>,&nbsp;
+    In your project's <wa-mpc-icon name="gear" variant="regular"></wa-mpc-icon> <strong>Settings</strong>,&nbsp;
     {%- if not currentUser.hasPro -%}
-      select a <wa-icon name="paintbrush" variant="regular"></wa-icon> <strong>Theme</strong> and a <wa-icon name="swatchbook" variant="regular"></wa-icon> <strong>Color Palette</strong> to use, save your changes, and bask in the glory of your new theme.
+      select a <wa-mpc-icon name="paintbrush" variant="regular"></wa-mpc-icon> <strong>Theme</strong> and a <wa-mpc-icon name="swatchbook" variant="regular"></wa-mpc-icon> <strong>Color Palette</strong> to use, save your changes, and bask in the glory of your new theme.
     {%- else -%}
-      <wa-icon name="paintbrush" variant="regular"></wa-icon> <strong>Edit Your Theme</strong> to open the Theme Builder and select a pre-built theme or customize your colors, fonts, icons, and more.
+      <wa-mpc-icon name="paintbrush" variant="regular"></wa-mpc-icon> <strong>Edit Your Theme</strong> to open the Theme Builder and select a pre-built theme or customize your colors, fonts, icons, and more.
     {%- endif -%}
   </p>
 {% endraw %}

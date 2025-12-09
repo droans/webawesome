@@ -13,9 +13,9 @@ import styles from './breadcrumb.css';
  * @since 2.0
  *
  * @slot - One or more breadcrumb items to display.
- * @slot separator - The separator to use between breadcrumb items. Works best with `<wa-icon>`.
+ * @slot separator - The separator to use between breadcrumb items. Works best with `<wa-mpc-icon>`.
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @csspart base - The component's base wrapper.
  */
@@ -91,11 +91,11 @@ export default class WaBreadcrumb extends WebAwesomeElement {
 
       <span hidden aria-hidden="true">
         <slot name="separator">
-          <wa-icon
+          <wa-mpc-icon
             name=${this.localize.dir() === 'rtl' ? 'chevron-left' : 'chevron-right'}
             library="system"
             variant="solid"
-          ></wa-icon>
+          ></wa-mpc-icon>
         </slot>
       </span>
     `;

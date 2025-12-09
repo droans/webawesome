@@ -225,28 +225,28 @@ The preferred placement of the select's listbox can be set with the `placement` 
 
 ### Start & End Decorations
 
-Use the `start` and `end` slots to add presentational elements like `<wa-icon>` within the combobox.
+Use the `start` and `end` slots to add presentational elements like `<wa-mpc-icon>` within the combobox.
 
 ```html {.example}
 <wa-select placeholder="Small" size="small" with-clear>
-  <wa-icon slot="start" name="house" variant="solid"></wa-icon>
-  <wa-icon slot="end" name="flag-checkered"></wa-icon>
+  <wa-mpc-icon slot="start" name="house" variant="solid"></wa-mpc-icon>
+  <wa-mpc-icon slot="end" name="flag-checkered"></wa-mpc-icon>
   <wa-option value="option-1">Option 1</wa-option>
   <wa-option value="option-2">Option 2</wa-option>
   <wa-option value="option-3">Option 3</wa-option>
 </wa-select>
 <br />
 <wa-select placeholder="Medium" size="medium" with-clear>
-  <wa-icon slot="start" name="house" variant="solid"></wa-icon>
-  <wa-icon slot="end" name="flag-checkered"></wa-icon>
+  <wa-mpc-icon slot="start" name="house" variant="solid"></wa-mpc-icon>
+  <wa-mpc-icon slot="end" name="flag-checkered"></wa-mpc-icon>
   <wa-option value="option-1">Option 1</wa-option>
   <wa-option value="option-2">Option 2</wa-option>
   <wa-option value="option-3">Option 3</wa-option>
 </wa-select>
 <br />
 <wa-select placeholder="Large" size="large" with-clear>
-  <wa-icon slot="start" name="house" variant="solid"></wa-icon>
-  <wa-icon slot="end" name="flag-checkered"></wa-icon>
+  <wa-mpc-icon slot="start" name="house" variant="solid"></wa-mpc-icon>
+  <wa-mpc-icon slot="end" name="flag-checkered"></wa-mpc-icon>
   <wa-option value="option-1">Option 1</wa-option>
   <wa-option value="option-2">Option 2</wa-option>
   <wa-option value="option-3">Option 3</wa-option>
@@ -262,15 +262,15 @@ Remember that custom tags are rendered in a shadow root. To style them, you can 
 ```html {.example}
 <wa-select placeholder="Select one" multiple with-clear class="custom-tag">
   <wa-option value="email" selected>
-    <wa-icon slot="start" name="envelope" variant="solid"></wa-icon>
+    <wa-mpc-icon slot="start" name="envelope" variant="solid"></wa-mpc-icon>
     Email
   </wa-option>
   <wa-option value="phone" selected>
-    <wa-icon slot="start" name="phone" variant="solid"></wa-icon>
+    <wa-mpc-icon slot="start" name="phone" variant="solid"></wa-mpc-icon>
     Phone
   </wa-option>
   <wa-option value="chat">
-    <wa-icon slot="start" name="comment" variant="solid"></wa-icon>
+    <wa-mpc-icon slot="start" name="comment" variant="solid"></wa-mpc-icon>
     Chat
   </wa-option>
 </wa-select>
@@ -282,12 +282,12 @@ Remember that custom tags are rendered in a shadow root. To style them, you can 
 
   select.getTag = (option, index) => {
     // Use the same icon used in wa-option
-    const name = option.querySelector('wa-icon[slot="start"]').name;
+    const name = option.querySelector('wa-mpc-icon[slot="start"]').name;
 
     // You can return a string, a Lit Template, or an HTMLElement here
     return `
       <wa-tag with-remove>
-        <wa-icon name="${name}" style="padding-inline-end: .5rem;"></wa-icon>
+        <wa-mpc-icon name="${name}" style="padding-inline-end: .5rem;"></wa-mpc-icon>
         ${option.label}
       </wa-tag>
     `;

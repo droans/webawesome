@@ -13,7 +13,7 @@ import styles from './radio.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @slot - The radio's label.
  *

@@ -20,7 +20,7 @@ layout: page
 {%- endif -%}
 to create a project with any one of these themes.
 {%- if not currentUser.hasPro -%}
-  &nbsp;(Plus, there are even more themes to love with Web Awesome Pro. <wa-icon name="heart" style="color: var(--wa-color-red-70);"></wa-icon>)
+  &nbsp;(Plus, there are even more themes to love with Web Awesome Pro. <wa-mpc-icon name="heart" style="color: var(--wa-color-red-70);"></wa-mpc-icon>)
 {%- endif -%}
 </p>
 {% endraw %}
@@ -95,29 +95,29 @@ to create a project with any one of these themes.
   {% for theme in themer.themes %}
     <div class="theme-instructions" data-theme="{{ theme.filename | stripExtension }}" {% if not loop.first %}hidden{% endif %}>
       <wa-tab-group>
-        <wa-tab panel="cdn"><wa-icon name="rocket-launch" variant="regular"></wa-icon> CDN</wa-tab>
-        <wa-tab panel="npm"><wa-icon name="box-open" variant="regular"></wa-icon> npm</wa-tab>
-        <wa-tab panel="self-hosted"><wa-icon name="arrow-down-to-line" variant="regular"></wa-icon> Self-Hosted</wa-tab>
+        <wa-tab panel="cdn"><wa-mpc-icon name="rocket-launch" variant="regular"></wa-mpc-icon> CDN</wa-tab>
+        <wa-tab panel="npm"><wa-mpc-icon name="box-open" variant="regular"></wa-mpc-icon> npm</wa-tab>
+        <wa-tab panel="self-hosted"><wa-mpc-icon name="arrow-down-to-line" variant="regular"></wa-mpc-icon> Self-Hosted</wa-tab>
 
         <wa-tab-panel name="cdn">
 {% markdown %}
 {% if theme.isPro %}
 <wa-callout variant="neutral" size="small">
-  <wa-icon name="info-circle" variant="regular"></wa-icon>
+  <wa-mpc-icon name="info-circle" variant="regular"></wa-mpc-icon>
   This theme can only be used on teams with a Pro subscription.
 </wa-callout>
 <br />
 {% else %}
 **For projects on Free teams:**
-1. Head over to your project's <wa-icon name="gear" variant="regular"></wa-icon> **Settings**.
-2. For your **Theme**, select <wa-icon name="paintbrush" variant="regular"></wa-icon> **{{ theme.filename | stripExtension | capitalize }}**.
-3. For your **Color Palette**, select <wa-icon name="swatchbook" variant="regular"></wa-icon> **{{ theme.palette.filename | stripExtension | capitalize }}**.
+1. Head over to your project's <wa-mpc-icon name="gear" variant="regular"></wa-mpc-icon> **Settings**.
+2. For your **Theme**, select <wa-mpc-icon name="paintbrush" variant="regular"></wa-mpc-icon> **{{ theme.filename | stripExtension | capitalize }}**.
+3. For your **Color Palette**, select <wa-mpc-icon name="swatchbook" variant="regular"></wa-mpc-icon> **{{ theme.palette.filename | stripExtension | capitalize }}**.
 4. Press **Save Changes** to immediately update anywhere you're using your project.
 {% endif %}
 
 **For projects on Pro teams:**
-1. Head over to your project's <wa-icon name="gear" variant="regular"></wa-icon> **Settings**.
-2. Press <wa-icon name="paintbrush" variant="regular"></wa-icon> **Edit Your Theme** to open the Theme Builder.
+1. Head over to your project's <wa-mpc-icon name="gear" variant="regular"></wa-mpc-icon> **Settings**.
+2. Press <wa-mpc-icon name="paintbrush" variant="regular"></wa-mpc-icon> **Edit Your Theme** to open the Theme Builder.
 3. Open **Theme** and select **{{ theme.filename | stripExtension | capitalize }}**.
 4. Press **Save Theme** to immediately update anywhere you're using your project.
 {% endmarkdown %}

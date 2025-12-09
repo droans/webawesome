@@ -19,7 +19,7 @@ import styles from './checkbox.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @slot - The checkbox's label.
  * @slot hint - Text that describes how to use the checkbox. Alternatively, you can use the `hint` attribute.
@@ -32,8 +32,8 @@ import styles from './checkbox.css';
  *
  * @csspart base - The component's label .
  * @csspart control - The square container that wraps the checkbox's checked state.
- * @csspart checked-icon - The checked icon, a `<wa-icon>` element.
- * @csspart indeterminate-icon - The indeterminate icon, a `<wa-icon>` element.
+ * @csspart checked-icon - The checked icon, a `<wa-mpc-icon>` element.
+ * @csspart indeterminate-icon - The indeterminate icon, a `<wa-mpc-icon>` element.
  * @csspart label - The container that wraps the checkbox's label.
  * @csspart hint - The hint's wrapper.
  *
@@ -228,7 +228,7 @@ export default class WaCheckbox extends WebAwesomeFormAssociatedElement {
             @click=${this.handleClick}
           />
 
-          <wa-icon part="${iconState}-icon icon" library="system" name=${iconName}></wa-icon>
+          <wa-mpc-icon part="${iconState}-icon icon" library="system" name=${iconName}></wa-mpc-icon>
         </span>
 
         <slot part="label"></slot>

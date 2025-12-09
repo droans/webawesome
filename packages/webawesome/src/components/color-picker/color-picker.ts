@@ -1230,12 +1230,12 @@ export default class WaColorPicker extends WebAwesomeFormAssociatedElement {
                     @blur=${this.stopNestedEventPropagation}
                     @focus=${this.stopNestedEventPropagation}
                   >
-                    <wa-icon
+                    <wa-mpc-icon
                       library="system"
                       name="eyedropper"
                       variant="solid"
                       label=${this.localize.term('selectAColorFromTheScreen')}
-                    ></wa-icon>
+                    ></wa-mpc-icon>
                   </wa-button>
                 `
               : ''}

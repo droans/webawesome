@@ -13,7 +13,7 @@ QR codes are useful for providing small pieces of information to users who can q
   <br />
 
   <wa-input maxlength="255" with-clear label="Value">
-    <wa-icon slot="start" name="link"></wa-icon>
+    <wa-mpc-icon slot="start" name="link"></wa-mpc-icon>
   </wa-input>
 </div>
 

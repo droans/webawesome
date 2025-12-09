@@ -22,19 +22,19 @@ Set the `orientation` attribute to `vertical` to make a vertical button group.
 ```html {.example}
 <wa-button-group orientation="vertical" label="Options">
   <wa-button>
-    <wa-icon slot="start" name="plus"></wa-icon>
+    <wa-mpc-icon slot="start" name="plus"></wa-mpc-icon>
     New
   </wa-button>
   <wa-button>
-    <wa-icon slot="start" name="folder-open"></wa-icon>
+    <wa-mpc-icon slot="start" name="folder-open"></wa-mpc-icon>
     Open
   </wa-button>
   <wa-button>
-    <wa-icon slot="start" name="save"></wa-icon>
+    <wa-mpc-icon slot="start" name="save"></wa-mpc-icon>
     Save
   </wa-button>
   <wa-button>
-    <wa-icon slot="start" name="print"></wa-icon>
+    <wa-mpc-icon slot="start" name="print"></wa-mpc-icon>
     Print
   </wa-button>
 </wa-button-group>
@@ -94,7 +94,7 @@ Create a split button using a button and a dropdown. Use a [visually hidden](/do
   <wa-button variant="brand">Save</wa-button>
   <wa-dropdown placement="bottom-end">
     <wa-button slot="trigger" variant="brand">
-      <wa-icon name="chevron-down" label="More options"></wa-icon>
+      <wa-mpc-icon name="chevron-down" label="More options"></wa-mpc-icon>
     </wa-button>
     <wa-dropdown-item>Save</wa-dropdown-item>
     <wa-dropdown-item>Save as&hellip;</wa-dropdown-item>
@@ -126,25 +126,25 @@ Create interactive toolbars with button groups.
 ```html {.example}
 <div class="button-group-toolbar">
   <wa-button-group label="History">
-    <wa-button id="undo-button"><wa-icon name="undo" variant="solid" label="Undo"></wa-icon></wa-button>
-    <wa-button id="redo-button"><wa-icon name="redo" variant="solid" label="Redo"></wa-icon></wa-button>
+    <wa-button id="undo-button"><wa-mpc-icon name="undo" variant="solid" label="Undo"></wa-mpc-icon></wa-button>
+    <wa-button id="redo-button"><wa-mpc-icon name="redo" variant="solid" label="Redo"></wa-mpc-icon></wa-button>
   </wa-button-group>
 
   <wa-button-group label="Formatting">
-    <wa-button id="button-bold"><wa-icon name="bold" variant="solid" label="Bold"></wa-icon></wa-button>
-    <wa-button id="button-italic"><wa-icon name="italic" variant="solid" label="Italic"></wa-icon></wa-button>
-    <wa-button id="button-underline"><wa-icon name="underline" variant="solid" label="Underline"></wa-icon></wa-button>
+    <wa-button id="button-bold"><wa-mpc-icon name="bold" variant="solid" label="Bold"></wa-mpc-icon></wa-button>
+    <wa-button id="button-italic"><wa-mpc-icon name="italic" variant="solid" label="Italic"></wa-mpc-icon></wa-button>
+    <wa-button id="button-underline"><wa-mpc-icon name="underline" variant="solid" label="Underline"></wa-mpc-icon></wa-button>
   </wa-button-group>
 
   <wa-button-group label="Alignment">
     <wa-button id="button-align-left">
-      <wa-icon name="align-left" variant="solid" label="Align Left"></wa-icon>
+      <wa-mpc-icon name="align-left" variant="solid" label="Align Left"></wa-mpc-icon>
     </wa-button>
     <wa-button id="button-align-center">
-      <wa-icon name="align-center" variant="solid" label="Align Center"></wa-icon>
+      <wa-mpc-icon name="align-center" variant="solid" label="Align Center"></wa-mpc-icon>
     </wa-button>
     <wa-button id="button-align-right">
-      <wa-icon name="align-right" variant="solid" label="Align Right"></wa-icon>
+      <wa-mpc-icon name="align-right" variant="solid" label="Align Right"></wa-mpc-icon>
     </wa-button>
   </wa-button-group>
 </div>

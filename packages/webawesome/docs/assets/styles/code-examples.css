@@ -54,7 +54,7 @@
   border-top-right-radius: var(--wa-border-radius-l);
   cursor: ew-resize;
 
-  wa-icon {
+  wa-mpc-icon {
     font-size: 1rem;
   }
 }
@@ -77,7 +77,7 @@
   display: none;
 }
 
-.code-example.open .code-example-toggle wa-icon {
+.code-example.open .code-example-toggle wa-mpc-icon {
   rotate: 180deg;
 }
 
@@ -136,7 +136,7 @@
     white-space: nowrap;
   }
 
-  wa-icon {
+  wa-mpc-icon {
     width: 1em;
     height: 1em;
     vertical-align: -2px;

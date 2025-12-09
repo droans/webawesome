@@ -11,7 +11,7 @@ describe('<wa-breadcrumb>', () => {
   for (const fixture of fixtures) {
     describe(`with "${fixture.type}" rendering`, () => {
       describe('when provided a standard list of el-breadcrumb-item children and no parameters', () => {
-        it('should render wa-icon as separator', async () => {
+        it('should render wa-mpc-icon as separator', async () => {
           const el = await fixture<WaBreadcrumb>(html`
             <wa-breadcrumb>
               <wa-breadcrumb-item>Catalog</wa-breadcrumb-item>
@@ -21,7 +21,7 @@ describe('<wa-breadcrumb>', () => {
             </wa-breadcrumb>
           `);
 
-          expect(el.querySelectorAll('wa-icon').length).to.eq(4);
+          expect(el.querySelectorAll('wa-mpc-icon').length).to.eq(4);
         });
 
         it('should pass accessibility tests', async () => {
@@ -81,7 +81,7 @@ describe('<wa-breadcrumb>', () => {
           expect(childNodes.length).to.eq(1);
         });
 
-        it('should replace the wa-icon separator with the provided separator', async () => {
+        it('should replace the wa-mpc-icon separator with the provided separator', async () => {
           const el = await fixture<WaBreadcrumb>(html`
             <wa-breadcrumb>
               <span class="replacement-separator" slot="separator">/</span>
@@ -91,7 +91,7 @@ describe('<wa-breadcrumb>', () => {
             </wa-breadcrumb>
           `);
           expect(el.querySelectorAll('.replacement-separator').length).to.eq(4);
-          expect(el.querySelectorAll('wa-icon').length).to.eq(0);
+          expect(el.querySelectorAll('wa-mpc-icon').length).to.eq(0);
         });
       });
 

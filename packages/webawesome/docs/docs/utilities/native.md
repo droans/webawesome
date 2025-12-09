@@ -10,13 +10,13 @@ Native styles use design tokens to spruce up native HTML elements so that they m
 ## Using native styles
 
 <wa-tab-group>
-  <wa-tab panel="cdn"><wa-icon name="rocket-launch" variant="regular"></wa-icon> CDN</wa-tab>
-  <wa-tab panel="npm"><wa-icon name="box-open" variant="regular"></wa-icon> npm</wa-tab>
-  <wa-tab panel="self-hosted"><wa-icon name="arrow-down-to-line" variant="regular"></wa-icon> Self-Hosted</wa-tab>
+  <wa-tab panel="cdn"><wa-mpc-icon name="rocket-launch" variant="regular"></wa-mpc-icon> CDN</wa-tab>
+  <wa-tab panel="npm"><wa-mpc-icon name="box-open" variant="regular"></wa-mpc-icon> npm</wa-tab>
+  <wa-tab panel="self-hosted"><wa-mpc-icon name="arrow-down-to-line" variant="regular"></wa-mpc-icon> Self-Hosted</wa-tab>
 
   <wa-tab-panel name="cdn">
 {% markdown %}
-1. Head over to your project's <wa-icon name="gear" variant="regular"></wa-icon> **Settings**.
+1. Head over to your project's <wa-mpc-icon name="gear" variant="regular"></wa-mpc-icon> **Settings**.
 2. Next to **Features**, select the **Native styles** checkbox.
 3. **Save Changes** to immediately update anywhere you're using your project.
 {% endmarkdown %}
@@ -424,16 +424,16 @@ Add the `wa-pill` class to give buttons rounded edges.
 <button class="wa-pill">Pill button</button>
 ```
 
-When using `<wa-icon>` within a button, wrap adjacent label text in `<span>` or similar to automatically add margin between the icon and the label, just like the `start` and `end` slots of `<wa-button>`.
+When using `<wa-mpc-icon>` within a button, wrap adjacent label text in `<span>` or similar to automatically add margin between the icon and the label, just like the `start` and `end` slots of `<wa-button>`.
 
 ```html {.example}
 <button>
-  <wa-icon name="plane-departure"></wa-icon>
+  <wa-mpc-icon name="plane-departure"></wa-mpc-icon>
   <span>Start Icon</span>
 </button>
 <button>
   <span>End Icon</span>
-  <wa-icon name="plane-arrival"></wa-icon>
+  <wa-mpc-icon name="plane-arrival"></wa-mpc-icon>
 </button>
 ```
 
@@ -567,7 +567,7 @@ Wrap form controls in a flex container to arrange them horizontally or verticall
   </label>
   <label><input type="checkbox" checked /> Add whipped butter</label>
   <button>
-    <wa-icon name="pancakes"></wa-icon>
+    <wa-mpc-icon name="pancakes"></wa-mpc-icon>
     Stack 'em up
   </button>
 </form>

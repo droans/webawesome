@@ -18,15 +18,15 @@ import styles from './copy-button.css';
  * @status experimental
  * @since 2.7
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  * @dependency wa-tooltip
  *
  * @event wa-copy - Emitted when the data has been copied.
  * @event wa-error - Emitted when the data could not be copied.
  *
- * @slot copy-icon - The icon to show in the default copy state. Works best with `<wa-icon>`.
- * @slot success-icon - The icon to show when the content is copied. Works best with `<wa-icon>`.
- * @slot error-icon - The icon to show when a copy error occurs. Works best with `<wa-icon>`.
+ * @slot copy-icon - The icon to show in the default copy state. Works best with `<wa-mpc-icon>`.
+ * @slot success-icon - The icon to show when the content is copied. Works best with `<wa-mpc-icon>`.
+ * @slot error-icon - The icon to show when a copy error occurs. Works best with `<wa-mpc-icon>`.
  *
  * @csspart button - The internal `<button>` element.
  * @csspart copy-icon - The container that holds the copy icon.
@@ -191,13 +191,13 @@ export default class WaCopyButton extends WebAwesomeElement {
         <!-- Render a visually hidden label to appease the accessibility checking gods -->
         <span class="wa-visually-hidden">${this.currentLabel}</span>
         <slot part="copy-icon" name="copy-icon">
-          <wa-icon library="system" name="copy" variant="regular"></wa-icon>
+          <wa-mpc-icon library="system" name="copy" variant="regular"></wa-mpc-icon>
         </slot>
         <slot part="success-icon" name="success-icon" variant="solid" hidden>
-          <wa-icon library="system" name="check"></wa-icon>
+          <wa-mpc-icon library="system" name="check"></wa-mpc-icon>
         </slot>
         <slot part="error-icon" name="error-icon" variant="solid" hidden>
-          <wa-icon library="system" name="xmark"></wa-icon>
+          <wa-mpc-icon library="system" name="xmark"></wa-mpc-icon>
         </slot>
         <wa-tooltip
           class=${classMap({

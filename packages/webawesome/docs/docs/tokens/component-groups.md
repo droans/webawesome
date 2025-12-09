@@ -73,7 +73,7 @@ Panels consist of components with larger, contained surface areas like [callout]
 ```html {.example}
 <div class="wa-stack">
   <wa-callout>
-    <wa-icon slot="icon" name="circle-info" variant="regular"></wa-icon>
+    <wa-mpc-icon slot="icon" name="circle-info" variant="regular"></wa-mpc-icon>
     This is a simple callout with an icon.
   </wa-callout>
   <wa-card>Here's a basic, no-nonsense card.</wa-card>
@@ -101,7 +101,7 @@ Tooltip styles are shared between the [tooltip](/docs/components/tooltip) compon
 
 ```html {.example}
 <wa-button id="bullseye-example" appearance="plain">
-  <wa-icon label="Target" name="bullseye"></wa-icon>
+  <wa-mpc-icon label="Target" name="bullseye"></wa-mpc-icon>
 </wa-button>
 <wa-tooltip for="bullseye-example" open trigger="manual">This is a tooltip</wa-tooltip>
 ```

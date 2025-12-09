@@ -29,7 +29,7 @@ markdown.use(markdownItMark);
       if (tokens[idx].nesting === 1) {
         return `
           <div class="callout callout-${variant}">
-            <wa-icon class="callout-icon" name="${icon}"></wa-icon>
+            <wa-mpc-icon class="callout-icon" name="${icon}"></wa-mpc-icon>
             <div class="callout-content">
         `;
       }

@@ -33,15 +33,15 @@ import styles from './select.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  * @dependency wa-popup
  * @dependency wa-tag
  * @dependency wa-option
  *
  * @slot - The listbox options. Must be `<wa-option>` elements. You can use `<wa-divider>` to group items visually.
  * @slot label - The input's label. Alternatively, you can use the `label` attribute.
- * @slot start - An element, such as `<wa-icon>`, placed at the start of the combobox.
- * @slot end - An element, such as `<wa-icon>`, placed at the end of the combobox.
+ * @slot start - An element, such as `<wa-mpc-icon>`, placed at the start of the combobox.
+ * @slot end - An element, such as `<wa-mpc-icon>`, placed at the end of the combobox.
  * @slot clear-icon - An icon to use in lieu of the default clear icon.
  * @slot expand-icon - The icon to show when the control is expanded and collapsed. Rotates on open and close.
  * @slot hint - Text that describes how to use the input. Alternatively, you can use the `hint` attribute.
@@ -1006,7 +1006,7 @@ export default class WaSelect extends WebAwesomeFormAssociatedElement {
                       tabindex="-1"
                     >
                       <slot name="clear-icon">
-                        <wa-icon name="circle-xmark" library="system" variant="regular"></wa-icon>
+                        <wa-mpc-icon name="circle-xmark" library="system" variant="regular"></wa-mpc-icon>
                       </slot>
                     </button>
                   `
@@ -1015,7 +1015,7 @@ export default class WaSelect extends WebAwesomeFormAssociatedElement {
               <slot name="end" part="end" class="end"></slot>
 
               <slot name="expand-icon" part="expand-icon" class="expand-icon">
-                <wa-icon library="system" name="chevron-down" variant="solid"></wa-icon>
+                <wa-mpc-icon library="system" name="chevron-down" variant="solid"></wa-mpc-icon>
               </slot>
             </div>
 

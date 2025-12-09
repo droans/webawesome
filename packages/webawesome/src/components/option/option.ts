@@ -13,13 +13,13 @@ import styles from './option.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @slot - The option's label.
- * @slot start - An element, such as `<wa-icon>`, placed before the label.
- * @slot end - An element, such as `<wa-icon>`, placed after the label.
+ * @slot start - An element, such as `<wa-mpc-icon>`, placed before the label.
+ * @slot end - An element, such as `<wa-mpc-icon>`, placed after the label.
  *
- * @csspart checked-icon - The checked icon, a `<wa-icon>` element.
+ * @csspart checked-icon - The checked icon, a `<wa-mpc-icon>` element.
  * @csspart label - The option's label.
  * @csspart start - The container that wraps the `start` slot.
  * @csspart end - The container that wraps the `end` slot.
@@ -186,14 +186,14 @@ export default class WaOption extends WebAwesomeElement {
 
   render() {
     return html`
-      <wa-icon
+      <wa-mpc-icon
         part="checked-icon"
         class="check"
         name="check"
         library="system"
         variant="solid"
         aria-hidden="true"
-      ></wa-icon>
+      ></wa-mpc-icon>
       <slot part="start" name="start" class="start"></slot>
       <slot part="label" class="label" @slotchange=${this.handleDefaultSlotChange}></slot>
       <slot part="end" name="end" class="end"></slot>

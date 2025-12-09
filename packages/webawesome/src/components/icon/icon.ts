@@ -39,7 +39,7 @@ interface IconSource {
  * @cssproperty [--secondary-color=currentColor] - Sets a duotone icon's secondary color.
  * @cssproperty [--secondary-opacity=0.4] - Sets a duotone icon's secondary opacity.
  */
-@customElement('wa-icon')
+@customElement('wa-mpc-icon')
 export default class WaIcon extends WebAwesomeElement {
   static css = styles;
 
@@ -255,6 +255,6 @@ export default class WaIcon extends WebAwesomeElement {
 
 declare global {
   interface HTMLElementTagNameMap {
-    'wa-icon': WaIcon;
+    'wa-mpc-icon': WaIcon;
   }
 }

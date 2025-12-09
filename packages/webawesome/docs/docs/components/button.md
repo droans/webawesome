@@ -103,10 +103,10 @@ When only an [icon](/docs/components/icon) is slotted into the `label` slot, the
 
 ```html {.example}
 <div class="wa-cluster">
-  <wa-button variant="neutral" appearance="accent"><wa-icon name="house" label="Home"></wa-icon></wa-button>
-  <wa-button variant="neutral" appearance="outlined"><wa-icon name="house" label="Home"></wa-icon></wa-button>
-  <wa-button variant="neutral" appearance="filled"><wa-icon name="house" label="Home"></wa-icon></wa-button>
-  <wa-button variant="neutral" appearance="plain"><wa-icon name="house" label="Home"></wa-icon></wa-button>
+  <wa-button variant="neutral" appearance="accent"><wa-mpc-icon name="house" label="Home"></wa-mpc-icon></wa-button>
+  <wa-button variant="neutral" appearance="outlined"><wa-mpc-icon name="house" label="Home"></wa-mpc-icon></wa-button>
+  <wa-button variant="neutral" appearance="filled"><wa-mpc-icon name="house" label="Home"></wa-mpc-icon></wa-button>
+  <wa-button variant="neutral" appearance="plain"><wa-mpc-icon name="house" label="Home"></wa-mpc-icon></wa-button>
 </div>
 ```
 
@@ -122,58 +122,58 @@ As expected, buttons can be given a custom width by setting the `width` CSS prop
 
 ### Start & End Decorations
 
-Use the `start` and `end` slots to add presentational elements like `<wa-icon>` next to the button label.
+Use the `start` and `end` slots to add presentational elements like `<wa-mpc-icon>` next to the button label.
 
 ```html {.example}
 <wa-button size="small">
-  <wa-icon slot="start" name="gear"></wa-icon>
+  <wa-mpc-icon slot="start" name="gear"></wa-mpc-icon>
   Settings
 </wa-button>
 
 <wa-button size="small">
-  <wa-icon slot="end" name="undo"></wa-icon>
+  <wa-mpc-icon slot="end" name="undo"></wa-mpc-icon>
   Refresh
 </wa-button>
 
 <wa-button size="small">
-  <wa-icon slot="start" name="link"></wa-icon>
-  <wa-icon slot="end" name="arrow-up-right-from-square"></wa-icon>
+  <wa-mpc-icon slot="start" name="link"></wa-mpc-icon>
+  <wa-mpc-icon slot="end" name="arrow-up-right-from-square"></wa-mpc-icon>
   Open
 </wa-button>
 
 <br /><br />
 
 <wa-button>
-  <wa-icon slot="start" name="gear"></wa-icon>
+  <wa-mpc-icon slot="start" name="gear"></wa-mpc-icon>
   Settings
 </wa-button>
 
 <wa-button>
-  <wa-icon slot="end" name="undo"></wa-icon>
+  <wa-mpc-icon slot="end" name="undo"></wa-mpc-icon>
   Refresh
 </wa-button>
 
 <wa-button>
-  <wa-icon slot="start" name="link"></wa-icon>
-  <wa-icon slot="end" name="arrow-up-right-from-square"></wa-icon>
+  <wa-mpc-icon slot="start" name="link"></wa-mpc-icon>
+  <wa-mpc-icon slot="end" name="arrow-up-right-from-square"></wa-mpc-icon>
   Open
 </wa-button>
 
 <br /><br />
 
 <wa-button size="large">
-  <wa-icon slot="start" name="gear"></wa-icon>
+  <wa-mpc-icon slot="start" name="gear"></wa-mpc-icon>
   Settings
 </wa-button>
 
 <wa-button size="large">
-  <wa-icon slot="end" name="undo"></wa-icon>
+  <wa-mpc-icon slot="end" name="undo"></wa-mpc-icon>
   Refresh
 </wa-button>
 
 <wa-button size="large">
-  <wa-icon slot="start" name="link"></wa-icon>
-  <wa-icon slot="end" name="arrow-up-right-from-square"></wa-icon>
+  <wa-mpc-icon slot="start" name="link"></wa-mpc-icon>
+  <wa-mpc-icon slot="end" name="arrow-up-right-from-square"></wa-mpc-icon>
   Open
 </wa-button>
 ```
@@ -184,7 +184,7 @@ Use the `with-caret` attribute to add a dropdown indicator when a button will tr
 
 ```html {.example}
 <wa-button size="small" with-caret>
-  <wa-icon name="gear" label="Settings"></wa-icon>
+  <wa-mpc-icon name="gear" label="Settings"></wa-mpc-icon>
 </wa-button>
 <wa-button size="small" with-caret>Small</wa-button>
 <wa-button size="medium" with-caret>Medium</wa-button>

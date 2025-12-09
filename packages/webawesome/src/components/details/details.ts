@@ -21,12 +21,12 @@ import styles from './details.css';
  * @status stable
  * @since 2.0
  *
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  *
  * @slot - The details' main content.
  * @slot summary - The details' summary. Alternatively, you can use the `summary` attribute.
- * @slot expand-icon - Optional expand icon to use instead of the default. Works best with `<wa-icon>`.
- * @slot collapse-icon - Optional collapse icon to use instead of the default. Works best with `<wa-icon>`.
+ * @slot expand-icon - Optional expand icon to use instead of the default. Works best with `<wa-mpc-icon>`.
+ * @slot collapse-icon - Optional collapse icon to use instead of the default. Works best with `<wa-mpc-icon>`.
  *
  * @event wa-show - Emitted when the details opens.
  * @event wa-after-show - Emitted after the details opens and all animations are complete.
@@ -287,10 +287,18 @@ export default class WaDetails extends WebAwesomeElement {
 
           <span part="icon">
             <slot name="expand-icon">
-              <wa-icon library="system" variant="solid" name=${isRtl ? 'chevron-left' : 'chevron-right'}></wa-icon>
+              <wa-mpc-icon
+                library="system"
+                variant="solid"
+                name=${isRtl ? 'chevron-left' : 'chevron-right'}
+              ></wa-mpc-icon>
             </slot>
             <slot name="collapse-icon">
-              <wa-icon library="system" variant="solid" name=${isRtl ? 'chevron-left' : 'chevron-right'}></wa-icon>
+              <wa-mpc-icon
+                library="system"
+                variant="solid"
+                name=${isRtl ? 'chevron-left' : 'chevron-right'}
+              ></wa-mpc-icon>
             </slot>
           </span>
         </summary>

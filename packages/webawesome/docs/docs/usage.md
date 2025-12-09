@@ -113,7 +113,7 @@ Some components also have _named_ slots. A named slot can be populated by adding
 
 ```html
 <wa-button>
-  <wa-icon slot="start" name="gear" variant="solid"></wa-icon>
+  <wa-mpc-icon slot="start" name="gear" variant="solid"></wa-mpc-icon>
   Settings
 </wa-button>
 ```

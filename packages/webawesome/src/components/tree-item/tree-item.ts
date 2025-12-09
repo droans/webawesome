@@ -26,7 +26,7 @@ import styles from './tree-item.css';
  * @since 2.0
  *
  * @dependency wa-checkbox
- * @dependency wa-icon
+ * @dependency wa-mpc-icon
  * @dependency wa-spinner
  *
  * @event wa-expand - Emitted when the tree item expands.
@@ -274,12 +274,20 @@ export default class WaTreeItem extends WebAwesomeElement {
                 this.loading,
                 () => html` <wa-spinner part="spinner" exportparts="base:spinner__base"></wa-spinner> `,
                 () => html`
-                  <wa-icon name=${isRtl ? 'chevron-left' : 'chevron-right'} library="system" variant="solid"></wa-icon>
+                  <wa-mpc-icon
+                    name=${isRtl ? 'chevron-left' : 'chevron-right'}
+                    library="system"
+                    variant="solid"
+                  ></wa-mpc-icon>
                 `,
               )}
             </slot>
             <slot class="expand-icon-slot" name="collapse-icon">
-              <wa-icon name=${isRtl ? 'chevron-left' : 'chevron-right'} library="system" variant="solid"></wa-icon>
+              <wa-mpc-icon
+                name=${isRtl ? 'chevron-left' : 'chevron-right'}
+                library="system"
+                variant="solid"
+              ></wa-mpc-icon>
             </slot>
           </div>
 

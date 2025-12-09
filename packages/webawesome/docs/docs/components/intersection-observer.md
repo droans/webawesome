@@ -10,7 +10,7 @@ This component leverages the [IntersectionObserver API](https://developer.mozill
 ```html {.example}
 <div id="intersection__overview">
   <wa-intersection-observer threshold="1" intersect-class="visible">
-    <div class="box"><wa-icon name="bulb"></wa-icon></div>
+    <div class="box"><wa-mpc-icon name="bulb"></wa-mpc-icon></div>
   </wa-intersection-observer>
 </div>
 
@@ -53,7 +53,7 @@ This component leverages the [IntersectionObserver API](https://developer.mozill
       margin-inline: auto;
       transition: all 50ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
-      wa-icon {
+      wa-mpc-icon {
         font-size: 3rem;
         stroke-width: 1px;
       }
