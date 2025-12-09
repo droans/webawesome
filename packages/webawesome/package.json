@@ -1,9 +1,9 @@
 {
-  "name": "@awesome.me/webawesome",
+  "name": "@droans/webawesome",
   "publishConfig": {
     "access": "public"
   },
-  "description": "A forward-thinking library of web components.",
+  "description": "Web Awesome fork for Music Assistant Player Card.",
   "version": "3.0.0",
   "homepage": "https://webawesome.com/",
   "author": "Web Awesome",
@@ -44,10 +44,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shoelace-style/webawesome.git"
+    "url": "git+https://github.com/droans/webawesome.git"
   },
   "bugs": {
-    "url": "https://github.com/shoelace-style/webawesome/issues"
+    "url": "https://github.com/droans/webawesome/issues"
   },
   "scripts": {
     "start": "node scripts/build.js --develop",
