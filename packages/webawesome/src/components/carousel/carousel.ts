@@ -250,7 +250,6 @@ export default class WaCarousel extends WebAwesomeElement {
 
     // fix(safari): forcing a style recalculation doesn't seem to immediately update the scroll
     // position in Safari. Setting "overflow" to "hidden" should force this behavior.
-    scrollContainer.style.setProperty('overflow', 'hidden');
 
     // get the final scroll position to the slide snapped by the browser
     const finalLeft = scrollContainer.scrollLeft;
