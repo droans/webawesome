@@ -166,7 +166,7 @@ export default css`
     align-items: center;
     cursor: default;
 
-    &::slotted(wa-icon) {
+    &::slotted(wa-mpc-icon) {
       color: var(--wa-color-neutral-on-quiet);
     }
   }

@@ -15,7 +15,7 @@ export default css`
     outline: none;
   }
 
-  slot:not([name])::slotted(wa-icon) {
+  slot:not([name])::slotted(wa-mpc-icon) {
     margin-inline-end: var(--wa-space-xs);
   }
 
@@ -85,7 +85,7 @@ export default css`
     display: none;
   }
 
-  .tree-item-loading .expand-icon-slot wa-icon {
+  .tree-item-loading .expand-icon-slot wa-mpc-icon {
     display: none;
   }
 

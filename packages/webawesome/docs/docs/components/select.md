@@ -292,7 +292,7 @@ Remember that custom tags are rendered in a shadow root. To style them, you can 
         <wa-mpc-icon name="${name}" style="padding-inline-end: .5rem;"></wa-mpc-icon>
 =======
       <wa-tag with-remove data-value="${option.value}">
-        <wa-icon name="${name}"></wa-icon>
+        <wa-mpc-icon name="${name}"></wa-mpc-icon>
 >>>>>>> upstream/next
         ${option.label}
       </wa-tag>

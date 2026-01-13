@@ -99,7 +99,7 @@ export default css`
     }
   }
 
-  ::slotted(wa-icon) {
+  ::slotted(wa-mpc-icon) {
     margin-inline-end: var(--wa-space-2xs, 0.25em);
     opacity: 90%;
     line-height: 1;

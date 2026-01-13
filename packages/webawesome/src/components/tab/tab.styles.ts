@@ -18,11 +18,11 @@ export default css`
     cursor: pointer;
     transition: color var(--wa-transition-fast) var(--wa-transition-easing);
 
-    ::slotted(wa-icon:first-child) {
+    ::slotted(wa-mpc-icon:first-child) {
       margin-inline-end: 0.5em;
     }
 
-    ::slotted(wa-icon:last-child) {
+    ::slotted(wa-mpc-icon:last-child) {
       margin-inline-start: 0.5em;
     }
   }

@@ -203,7 +203,7 @@ export default css`
     aspect-ratio: 1;
   }
 
-  .button.is-icon-button:has(wa-icon) {
+  .button.is-icon-button:has(wa-mpc-icon) {
     width: auto;
   }
 
@@ -232,7 +232,7 @@ export default css`
     display: flex;
   }
 
-  .label::slotted(wa-icon) {
+  .label::slotted(wa-mpc-icon) {
     align-self: center;
   }
 
@@ -240,7 +240,7 @@ export default css`
    * Caret modifier
    */
 
-  wa-icon[part='caret'] {
+  wa-mpc-icon[part='caret'] {
     display: flex;
     align-self: center;
     align-items: center;
